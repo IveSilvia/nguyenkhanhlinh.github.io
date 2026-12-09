@@ -1,0 +1,2768 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Khánh Linh — Digital Marketing &amp; MarTech Specialist</title>
+  <meta name="description" content="Personal ePortfolio of Nguyễn Khánh Linh — Final-year Business & Technology and Digital Marketing specialist bridging creative storytelling with AI, analytics, and data-driven growth." />
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans + CJK Support (KR, JP, SC) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDark: '#052E24',
+            emeraldDeep: '#064E3B',
+            emeraldBrand: '#059669',
+            emeraldLight: '#10B981',
+            mintFresh: '#6EE7B7',
+            mintSoft: '#A7F3D0',
+            surfaceSage: '#F4F6F4',
+            warmGray: '#EAEAEA',
+            hairline: '#D1D5DB',
+            hairlineDark: '#1F4E42',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Noto Sans KR"', '"Noto Sans JP"', '"Noto Sans SC"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans KR"', '"Noto Sans JP"', '"Noto Sans SC"', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Clean Solid Backgrounds & Lighter 58% Emerald Scrim Over Optional Photos (No grids, blobs, or glows) */
+    .hero-atmosphere {
+      background-color: #052E24;
+      background-image:
+        linear-gradient(rgba(5, 46, 36, 0.58), rgba(5, 46, 36, 0.58)),
+        url('assets/hero-bg.jpg');
+      background-size: cover, cover;
+      background-position: center, center;
+      text-shadow: 0 1px 2px rgba(5, 46, 36, 0.45);
+    }
+
+    .cta-atmosphere {
+      background-color: #052E24;
+      background-image:
+        linear-gradient(rgba(5, 46, 36, 0.58), rgba(5, 46, 36, 0.58)),
+        url('assets/cta-bg.jpg');
+      background-size: cover, cover;
+      background-position: center, center;
+      text-shadow: 0 1px 2px rgba(5, 46, 36, 0.45);
+    }
+
+    /* Crisp Hairline Hover State (Flat, Zero Floating Shadows) */
+    .case-card {
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .case-card:hover {
+      border-color: #059669;
+      background-color: #F4F6F4;
+    }
+
+    /* Modal Transition (Sharp Architectural Panel) */
+    #case-modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    #case-modal.open #case-modal-panel {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Sharp Editorial Scrollbar inside Modal */
+    .modal-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .modal-scroll::-webkit-scrollbar-track {
+      background: #F4F6F4;
+    }
+    .modal-scroll::-webkit-scrollbar-thumb {
+      background: #9CA3AF;
+    }
+  </style>
+
+  <!-- Graceful Flat Image Fallback Handler -->
+  <script>
+    function handleImageFallback(img, label) {
+      if (img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = 'true';
+      const safeLabel = (label || img.alt || 'Portfolio Asset').replace(/[<>&"']/g, '');
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+          <rect width="800" height="600" fill="#052E24"/>
+          <rect x="24" y="24" width="752" height="552" fill="none" stroke="#1F4E42" stroke-width="1"/>
+          <text x="400" y="292" font-family="Georgia, serif" font-size="26" font-weight="600" fill="#FFFFFF" text-anchor="middle">${safeLabel.slice(0, 44)}</text>
+          <text x="400" y="328" font-family="Plus Jakarta Sans, sans-serif" font-size="13" letter-spacing="2" fill="#A7F3D0" text-anchor="middle">ASSET PLACEHOLDER · ASSETS/</text>
+        </svg>`;
+      img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-900 font-sans antialiased selection:bg-mintFresh selection:text-emeraldDark">
+
+  <!-- 1. TOP UTILITY BAR -->
+  <div class="bg-emeraldDark text-emerald-100/90 text-xs border-b border-hairlineDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span data-i18n="top_location">Hanoi City, Vietnam</span>
+        <span class="hidden sm:inline text-hairlineDark">|</span>
+        <a href="mailto:khanhlinh27112005@gmail.com" class="hover:text-mintFresh transition-colors">
+          khanhlinh27112005@gmail.com
+        </a>
+        <span class="hidden md:inline text-hairlineDark">|</span>
+        <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-kh%C3%A1nh-linh-5060982bb/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwcCdIm3bRWOkiLlUoqjlRA%3D%3D"
+           target="_blank" rel="noopener noreferrer"
+           class="hover:text-mintFresh transition-colors"
+           data-i18n="top_linkedin">
+          LinkedIn Profile
+        </a>
+      </div>
+      <div class="font-medium text-mintSoft tracking-wide" data-i18n="top_status">
+        Open to Digital Marketing &amp; MarTech Roles
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-white border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+      <!-- Editorial Wordmark -->
+      <a href="#top" class="group shrink-0">
+        <span class="block font-serif text-xl sm:text-2xl font-bold text-emeraldDark tracking-tight leading-none group-hover:text-emeraldBrand transition-colors">Nguyễn Khánh Linh</span>
+        <span class="block text-[11px] uppercase tracking-[0.16em] text-gray-600 font-semibold mt-1" data-i18n="brand_subtitle">Digital Marketing &amp; MarTech Specialist</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-7 text-sm font-medium text-gray-700">
+        <a href="#about" class="whitespace-nowrap hover:text-emeraldBrand transition-colors" data-i18n="nav_about">About</a>
+        <a href="#experience" class="whitespace-nowrap hover:text-emeraldBrand transition-colors" data-i18n="nav_experience">Experience</a>
+        <a href="#ai-lab" class="whitespace-nowrap hover:text-emeraldBrand transition-colors" data-i18n="nav_ailab">AI Lab</a>
+        <a href="#case-studies" class="whitespace-nowrap hover:text-emeraldBrand transition-colors" data-i18n="nav_cases">Case Studies</a>
+        <a href="#competencies" class="whitespace-nowrap hover:text-emeraldBrand transition-colors" data-i18n="nav_competencies">Competencies</a>
+        <a href="#contact" class="whitespace-nowrap hover:text-emeraldBrand transition-colors" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Desktop Language Switcher + CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3 shrink-0">
+        <!-- Minimalist Editorial Language Dropdown (0px sharp corners, 1px hairline border, no flag emojis) -->
+        <div class="relative hidden sm:block" id="lang-dropdown-wrap">
+          <button id="lang-dropdown-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Select Language"
+                  class="inline-flex items-center gap-2 border border-hairline bg-white hover:border-emeraldDark text-emeraldDark text-xs font-bold tracking-wider px-3 py-2.5 transition-colors">
+            <span id="lang-current-code">EN</span>
+            <svg class="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+
+          <div id="lang-dropdown-menu" role="listbox" aria-label="Language options"
+               class="hidden absolute right-0 mt-1 w-44 bg-white border border-emeraldDark z-50">
+            <button type="button" data-lang="en" role="option" class="lang-option w-full text-left px-3.5 py-2.5 text-xs flex items-center justify-between border-b border-hairline hover:bg-surfaceSage transition-colors">
+              <span class="font-bold tracking-wider text-emeraldDark">EN</span>
+              <span class="text-gray-700">English</span>
+            </button>
+            <button type="button" data-lang="vi" role="option" class="lang-option w-full text-left px-3.5 py-2.5 text-xs flex items-center justify-between border-b border-hairline hover:bg-surfaceSage transition-colors">
+              <span class="font-bold tracking-wider text-emeraldDark">VI</span>
+              <span class="text-gray-700">Tiếng Việt</span>
+            </button>
+            <button type="button" data-lang="ko" role="option" class="lang-option w-full text-left px-3.5 py-2.5 text-xs flex items-center justify-between border-b border-hairline hover:bg-surfaceSage transition-colors">
+              <span class="font-bold tracking-wider text-emeraldDark">KO</span>
+              <span class="text-gray-700">한국어</span>
+            </button>
+            <button type="button" data-lang="zh" role="option" class="lang-option w-full text-left px-3.5 py-2.5 text-xs flex items-center justify-between border-b border-hairline hover:bg-surfaceSage transition-colors">
+              <span class="font-bold tracking-wider text-emeraldDark">ZH</span>
+              <span class="text-gray-700">中文</span>
+            </button>
+            <button type="button" data-lang="ja" role="option" class="lang-option w-full text-left px-3.5 py-2.5 text-xs flex items-center justify-between hover:bg-surfaceSage transition-colors">
+              <span class="font-bold tracking-wider text-emeraldDark">JA</span>
+              <span class="text-gray-700">日本語</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-emeraldBrand hover:bg-emeraldDeep text-white text-sm font-semibold px-5 py-2.5 rounded whitespace-nowrap transition-colors" data-i18n="nav_cta">
+          Get in Touch
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+                class="lg:hidden inline-flex items-center justify-center p-2 text-emeraldDark hover:bg-surfaceSage border border-hairline focus:outline-none">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-hairline px-4 py-4 space-y-1">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 text-sm font-medium text-gray-800 hover:bg-surfaceSage hover:text-emeraldBrand" data-i18n="mob_about">About &amp; Philosophy</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2.5 text-sm font-medium text-gray-800 hover:bg-surfaceSage hover:text-emeraldBrand" data-i18n="mob_experience">Experience Lab</a>
+      <a href="#ai-lab" class="mobile-nav-link block px-3 py-2.5 text-sm font-medium text-gray-800 hover:bg-surfaceSage hover:text-emeraldBrand" data-i18n="mob_ailab">Generative AI Lab</a>
+      <a href="#case-studies" class="mobile-nav-link block px-3 py-2.5 text-sm font-medium text-gray-800 hover:bg-surfaceSage hover:text-emeraldBrand" data-i18n="mob_cases">Strategy Case Studies</a>
+      <a href="#competencies" class="mobile-nav-link block px-3 py-2.5 text-sm font-medium text-gray-800 hover:bg-surfaceSage hover:text-emeraldBrand" data-i18n="mob_competencies">Core Competencies</a>
+
+      <!-- Mobile Language Selector (Sharp 0px inline selector, zero flag emojis) -->
+      <div class="pt-3 pb-2 border-t border-hairline mt-2">
+        <span class="block px-3 text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-2" data-i18n="mob_lang_label">Language</span>
+        <div class="grid grid-cols-5 gap-1.5 px-3">
+          <button type="button" data-lang="en" class="mobile-lang-btn py-2 border border-hairline text-xs font-bold tracking-wider text-center transition-colors">EN</button>
+          <button type="button" data-lang="vi" class="mobile-lang-btn py-2 border border-hairline text-xs font-bold tracking-wider text-center transition-colors">VI</button>
+          <button type="button" data-lang="ko" class="mobile-lang-btn py-2 border border-hairline text-xs font-bold tracking-wider text-center transition-colors">KO</button>
+          <button type="button" data-lang="zh" class="mobile-lang-btn py-2 border border-hairline text-xs font-bold tracking-wider text-center transition-colors">ZH</button>
+          <button type="button" data-lang="ja" class="mobile-lang-btn py-2 border border-hairline text-xs font-bold tracking-wider text-center transition-colors">JA</button>
+        </div>
+      </div>
+
+      <div class="pt-2">
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded text-sm font-semibold bg-emeraldBrand text-white text-center" data-i18n="nav_cta">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. ATMOSPHERIC SPLIT HERO BANNER -->
+    <section class="hero-atmosphere text-white border-b border-hairlineDark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-mintFresh border-l-2 border-mintFresh pl-3" data-i18n="hero_eyebrow">
+              Business &amp; Technology × Digital Marketing
+            </p>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.75rem] font-semibold leading-[1.1] tracking-tight text-white" data-i18n-html="hero_headline">
+              Bridging Creative Storytelling with <span class="text-mintFresh italic font-medium">AI &amp; Data-Driven</span> Growth
+            </h1>
+
+            <p class="text-base sm:text-lg text-white/95 leading-relaxed max-w-2xl" data-i18n-html="hero_desc">
+              Final-year Business &amp; Technology and Digital Marketing specialist in Ho Chi Minh City &amp; Hanoi-combining commercial rigor with hands-on execution across a <strong class="text-white font-semibold">40.2K-follower TikTok channel</strong>, multi-brand social operations, and <strong class="text-white font-semibold">R analytics &amp; generative AI</strong> workflows.
+            </p>
+
+            <p class="text-xs sm:text-sm font-medium tracking-wide text-mintSoft pt-1" data-i18n="hero_pillars">
+              Creative Execution &nbsp;·&nbsp; Technological Fluency &nbsp;·&nbsp; Commercial Rigor
+            </p>
+
+            <div class="pt-3 flex flex-wrap items-center gap-4">
+              <a href="#case-studies" class="inline-flex items-center gap-2 bg-emeraldBrand hover:bg-emeraldLight text-white font-semibold px-6 py-3.5 rounded transition-colors">
+                <span data-i18n="hero_btn_cases">View Case Studies</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+                </svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 bg-emeraldDark/40 hover:bg-emeraldDark/70 border border-mintSoft/60 text-white font-semibold px-6 py-3.5 rounded transition-colors" data-i18n="hero_btn_contact">
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column (5 cols): Clean Sharp Rectangular Portrait Frame -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="w-full max-w-[380px] border border-hairlineDark bg-emeraldDark p-2">
+              <div class="aspect-[4/5] w-full overflow-hidden bg-emeraldDark">
+                <img src="assets/profile.jpg"
+                     alt="Portrait of Nguyễn Khánh Linh - Digital Marketing & MarTech Specialist"
+                     onerror="handleImageFallback(this, 'Nguyễn Khánh Linh')"
+                     class="w-full h-full object-cover object-top" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIGNATURE 4-COLUMN CONTRASTING PILLAR STRIP -->
+    <section aria-label="Core Expertise Pillars" class="w-full grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 border-b border-hairline">
+      <!-- Col 1: Dark Forest -->
+      <a href="#experience" class="group bg-emeraldDark text-white p-8 lg:p-10 flex flex-col justify-between border-b sm:border-b-0 sm:border-r border-hairlineDark hover:bg-emeraldDeep transition-colors">
+        <div>
+          <span class="block font-serif text-lg text-mintFresh mb-5">01</span>
+          <h2 class="font-serif text-2xl font-semibold mb-2.5" data-i18n="pillar1_title">Growth &amp; Creator Lab</h2>
+          <p class="text-sm text-emerald-100/85 leading-relaxed" data-i18n="pillar1_desc">
+            Scaling organic TikTok audiences (40.2K+) and testing conversion psychology across short-form content formats.
+          </p>
+        </div>
+        <span class="mt-7 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-mintFresh">
+          <span data-i18n="pillar1_cta">Explore Lab</span>
+          <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+        </span>
+      </a>
+
+      <!-- Col 2: Charcoal Slate -->
+      <a href="#experience" class="group bg-[#4B5563] text-white p-8 lg:p-10 flex flex-col justify-between border-b xl:border-b-0 xl:border-r border-gray-600 hover:bg-[#374151] transition-colors">
+        <div>
+          <span class="block font-serif text-lg text-mintSoft mb-5">02</span>
+          <h2 class="font-serif text-2xl font-semibold mb-2.5" data-i18n="pillar2_title">Brand &amp; Event Ops</h2>
+          <p class="text-sm text-gray-200 leading-relaxed" data-i18n="pillar2_desc">
+            1-year social operations, 3-month fashion marketing internship, and live event community activation.
+          </p>
+        </div>
+        <span class="mt-7 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-mintSoft">
+          <span data-i18n="pillar2_cta">View Operations</span>
+          <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+        </span>
+      </a>
+
+      <!-- Col 3: Crisp Warm Gray -->
+      <a href="#ai-lab" class="group bg-warmGray text-gray-900 p-8 lg:p-10 flex flex-col justify-between border-b sm:border-b-0 sm:border-r border-hairline hover:bg-gray-200 transition-colors">
+        <div>
+          <span class="block font-serif text-lg text-emeraldBrand mb-5">03</span>
+          <h2 class="font-serif text-2xl font-semibold text-emeraldDark mb-2.5" data-i18n="pillar3_title">MarTech &amp; AI Workflow</h2>
+          <p class="text-sm text-gray-700 leading-relaxed" data-i18n="pillar3_desc">
+            Generative AI video pipelines, AR retail concepts, and practical Meta Ads campaign execution.
+          </p>
+        </div>
+        <span class="mt-7 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-emeraldBrand">
+          <span data-i18n="pillar3_cta">Inspect AI Pipeline</span>
+          <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+        </span>
+      </a>
+
+      <!-- Col 4: Mint Emerald -->
+      <a href="#case-studies" class="group bg-mintFresh text-emeraldDark p-8 lg:p-10 flex flex-col justify-between hover:bg-mintSoft transition-colors">
+        <div>
+          <span class="block font-serif text-lg text-emeraldDark mb-5">04</span>
+          <h2 class="font-serif text-2xl font-semibold mb-2.5" data-i18n="pillar4_title">Analytics &amp; Strategy</h2>
+          <p class="text-sm text-emeraldDark/90 leading-relaxed" data-i18n="pillar4_desc">
+            Predictive modeling in R, Excel Solver optimization, Power BI dashboards, and ethical AI/GDPR governance.
+          </p>
+        </div>
+        <span class="mt-7 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-emeraldDark">
+          <span data-i18n="pillar4_cta">Browse Case Studies</span>
+          <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- 4. ABOUT & WORKING PHILOSOPHY ("HOW I DELIVER VALUE") -->
+    <section id="about" class="scroll-mt-24 py-20 lg:py-28 bg-white border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+          <!-- Left Column: Hybrid Profile + Vinalink Training -->
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldBrand mb-2" data-i18n="about_eyebrow">How I Deliver Value</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-emeraldDark leading-tight" data-i18n="about_heading">
+                A Hybrid Marketer Built for Modern MarTech Teams
+              </h2>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed" data-i18n-html="about_p1">
+              Completing a dual focus in <strong class="text-gray-900">Business &amp; Technology</strong> and <strong class="text-gray-900">Digital Marketing</strong> at RMIT University Vietnam gave me a distinct operating advantage: I understand consumer storytelling from a brand perspective while speaking fluently in analytics, AI pipelines, and data governance.
+            </p>
+            <p class="text-gray-700 leading-relaxed" data-i18n-html="about_p2">
+              Alongside strategic modeling, I pursued hands-on paid media execution through intensive <strong class="text-gray-900">Facebook Ads practical training at Vinalink Academy HCMC</strong>-mastering campaign architecture, pixel event setup, audience segmentation, and ROAS budget discipline.
+            </p>
+
+            <!-- Vinalink Practical Proof Card -->
+            <div class="border border-hairline bg-surfaceSage">
+              <div class="grid grid-cols-1 sm:grid-cols-5">
+                <div class="sm:col-span-2 aspect-[4/3] sm:aspect-auto bg-emeraldDark border-b sm:border-b-0 sm:border-r border-hairline">
+                  <img src="assets/vinalink.jpg"
+                       alt="Hands-on Facebook Ads practical training at Vinalink Academy Ho Chi Minh City"
+                       onerror="handleImageFallback(this, 'Vinalink Academy HCMC')"
+                       class="w-full h-full object-cover" />
+                </div>
+                <div class="sm:col-span-3 p-6 flex flex-col justify-center">
+                  <span class="block text-[11px] font-bold uppercase tracking-[0.16em] text-emeraldBrand mb-1" data-i18n="vinalink_eyebrow">Applied Paid Media</span>
+                  <h3 class="font-serif text-2xl font-semibold text-emeraldDark mb-2">Vinalink Academy HCMC</h3>
+                  <p class="text-xs sm:text-sm text-gray-700 leading-relaxed" data-i18n="vinalink_desc">
+                    Intensive Facebook Ads workshop translating marketing objectives into live Meta Ads Manager setups, audience testing trees, and ROAS-focused creative diagnostics.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Why Work With Me Panel -->
+          <div class="lg:col-span-6">
+            <div class="bg-surfaceSage border border-hairline p-8 sm:p-10">
+              <div class="pb-5 mb-7 border-b border-hairline">
+                <p class="text-xs font-bold uppercase tracking-[0.18em] text-emeraldBrand" data-i18n="phil_eyebrow">Core Work Philosophy</p>
+                <h3 class="font-serif text-3xl font-semibold text-emeraldDark mt-1" data-i18n="phil_heading">Why Work With Me</h3>
+              </div>
+
+              <div class="divide-y divide-hairline">
+                <!-- Principle 1 -->
+                <div class="pb-6 flex gap-5">
+                  <span class="font-serif text-2xl font-semibold text-emeraldBrand shrink-0 leading-none pt-1">01</span>
+                  <div>
+                    <h4 class="font-semibold text-emeraldDark text-base sm:text-lg" data-i18n="phil_1_title">Strategic Tech Deployment</h4>
+                    <p class="text-sm text-gray-700 leading-relaxed mt-1.5" data-i18n-html="phil_1_desc">
+                      I don't build heavy software from scratch-I bridge business goals and technical teams (<span class="italic">network of competence</span>) to deploy AI, AR, and analytics where they drive measurable ROI.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Principle 2 -->
+                <div class="py-6 flex gap-5">
+                  <span class="font-serif text-2xl font-semibold text-emeraldBrand shrink-0 leading-none pt-1">02</span>
+                  <div>
+                    <h4 class="font-semibold text-emeraldDark text-base sm:text-lg" data-i18n="phil_2_title">Conversion Over Vanity Metrics</h4>
+                    <p class="text-sm text-gray-700 leading-relaxed mt-1.5" data-i18n="phil_2_desc">
+                      Creative reach means little without purchase intent and unit-economics discipline. If an organic format generates views without commercial conversion, I diagnose the gap and pivot fast.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Principle 3 -->
+                <div class="pt-6 flex gap-5">
+                  <span class="font-serif text-2xl font-semibold text-emeraldBrand shrink-0 leading-none pt-1">03</span>
+                  <div>
+                    <h4 class="font-semibold text-emeraldDark text-base sm:text-lg" data-i18n="phil_3_title">Sustainable High Performance</h4>
+                    <p class="text-sm text-gray-700 leading-relaxed mt-1.5" data-i18n="phil_3_desc">
+                      Structured campaign workflows, realistic sprint pacing, and cognitive balance prevent creative burnout-ensuring consistent execution quality across fast-moving agency and in-house timelines.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. REAL-WORLD MARKETING LAB (EXPERIENCE SHOWCASE) -->
+    <section id="experience" class="scroll-mt-24 py-20 lg:py-28 bg-surfaceSage border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-14">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldBrand mb-2" data-i18n="exp_eyebrow">Real-World Marketing Lab</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-emeraldDark leading-tight" data-i18n="exp_heading">
+            Proven Execution Across Creator Channels, Events &amp; Brands
+          </h2>
+          <p class="text-gray-700 mt-3 leading-relaxed" data-i18n="exp_sub">
+            Every initiative below reflects live market execution-structured around the commercial challenge, tactical action, and strategic business insight retained.
+          </p>
+        </div>
+
+        <!-- 2x2 Editorial Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Card 1: TikTok Creator & Affiliate Lab -->
+          <article class="bg-white border border-hairline flex flex-col">
+            <div class="aspect-[16/10] bg-emeraldDark border-b border-hairline overflow-hidden">
+              <img src="assets/tiktok-ru.jpg"
+                   alt="TikTok channel @ive._700 showing 40.2K followers and 396.4K likes"
+                   onerror="handleImageFallback(this, 'TikTok @ive._700 · 40.2K Followers')"
+                   class="w-full h-full object-cover object-top" />
+            </div>
+            <div class="p-7 sm:p-8 flex-1 flex flex-col">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-hairline">
+                <span class="text-xs font-bold uppercase tracking-[0.14em] text-emeraldBrand" data-i18n="exp1_cat">Creator Growth &amp; Affiliate</span>
+                <span class="text-xs font-semibold text-gray-700" data-i18n="exp1_meta">@ive._70 · 40.2K Followers · 396.4K Likes</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-emeraldDark mb-5" data-i18n="exp1_title">TikTok Creator &amp; Affiliate Lab</h3>
+
+              <dl class="space-y-4 text-sm">
+                <div class="border-l-2 border-gray-400 pl-4">
+                  <dt class="font-bold text-gray-900 text-xs uppercase tracking-wider" data-i18n="lbl_challenge">Challenge</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n="exp1_challenge">Build an organic community from zero and test whether animated storytelling could convert directly into beauty affiliate revenue.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldBrand pl-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_action">Action</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n-html="exp1_action">Scaled <strong class="text-gray-900">@ive._70</strong> to 40.2K followers and 396.4K likes via custom mascot storytelling, interactive Q&amp;A formats, and structured affiliate link tests.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldDark bg-surfaceSage p-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_insight">Commercial Insight</dt>
+                  <dd class="text-gray-800 mt-1 leading-relaxed" data-i18n="exp1_insight">Diagnosed why animated tutorials drove high reach but low purchase intent (lack of physical product demos and trust proof) and exited low-margin affiliate testing early.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Card 2: Hobby Horizon - Escape Velocity -->
+          <article class="bg-white border border-hairline flex flex-col">
+            <div class="aspect-[16/10] bg-emeraldDark border-b border-hairline overflow-hidden">
+              <img src="assets/hobby-horizon.jpg"
+                   alt="Hobby Horizon Escape Velocity Marketing Team Certification, Nov 2–3, 2024"
+                   onerror="handleImageFallback(this, 'Hobby Horizon Certification')"
+                   class="w-full h-full object-cover" />
+            </div>
+            <div class="p-7 sm:p-8 flex-1 flex flex-col">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-hairline">
+                <span class="text-xs font-bold uppercase tracking-[0.14em] text-emeraldBrand" data-i18n="exp2_cat">Event &amp; Community Marketing</span>
+                <span class="text-xs font-semibold text-gray-700" data-i18n="exp2_meta">Certified Team · Nov 2–3, 2024</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-emeraldDark mb-5" data-i18n="exp2_title">Hobby Horizon - Escape Velocity</h3>
+
+              <dl class="space-y-4 text-sm">
+                <div class="border-l-2 border-gray-400 pl-4">
+                  <dt class="font-bold text-gray-900 text-xs uppercase tracking-wider" data-i18n="lbl_challenge">Challenge</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n="exp2_challenge">Mobilize high-intent cosplayer and pop-culture audiences on a lean event marketing budget with tight pre-event timelines.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldBrand pl-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_action">Action</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n="exp2_action">Sourced international niche KOLs, produced promo assets, executed Facebook group seeding, managed real-time Messenger community funnels, and captured post-event photography.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldDark bg-surfaceSage p-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_insight">Commercial Insight</dt>
+                  <dd class="text-gray-800 mt-1 leading-relaxed" data-i18n="exp2_insight">Subculture communities convert significantly stronger through peer-led Facebook group seeding and direct Messenger touchpoints than broad generic ads.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Card 3: Brand Social Operations - Mazano & Spa Vạn An -->
+          <article class="bg-white border border-hairline flex flex-col">
+            <div class="grid grid-cols-2 border-b border-hairline aspect-[16/10]">
+              <div class="relative overflow-hidden bg-emeraldDark border-r border-hairline">
+                <img src="assets/mazano.jpg"
+                     alt="Mazano Fashion lookbook visual production"
+                     onerror="handleImageFallback(this, 'Mazano Fashion')"
+                     class="w-full h-full object-cover" />
+                <span class="absolute bottom-0 left-0 bg-emeraldDark text-white text-[11px] font-semibold px-3 py-1">Mazano</span>
+              </div>
+              <div class="relative overflow-hidden bg-emeraldDark">
+                <img src="assets/van-an.jpg"
+                     alt="Spa Vạn An Facebook page social operations"
+                     onerror="handleImageFallback(this, 'Spa Vạn An HCMC')"
+                     class="w-full h-full object-cover" />
+                <span class="absolute bottom-0 left-0 bg-emeraldDark text-white text-[11px] font-semibold px-3 py-1">Spa Vạn An (HCMC)</span>
+              </div>
+            </div>
+            <div class="p-7 sm:p-8 flex-1 flex flex-col">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-hairline">
+                <span class="text-xs font-bold uppercase tracking-[0.14em] text-emeraldBrand" data-i18n="exp3_cat">In-House &amp; Agency Operations</span>
+                <span class="text-xs font-semibold text-gray-700" data-i18n="exp3_meta">3-Mo Intern + 1-Yr Social Ops</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-emeraldDark mb-5" data-i18n="exp3_title">Brand Social Ops - Mazano &amp; Spa Vạn An</h3>
+
+              <dl class="space-y-4 text-sm">
+                <div class="border-l-2 border-gray-400 pl-4">
+                  <dt class="font-bold text-gray-900 text-xs uppercase tracking-wider" data-i18n="lbl_challenge">Challenge</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n="exp3_challenge">Maintain consistent brand aesthetics and local customer engagement across two distinct verticals: seasonal fashion retail and wellness services.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldBrand pl-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_action">Action</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n-html="exp3_action">Completed a 3-month fashion marketing internship producing lookbook visuals for <strong class="text-gray-900">Mazano</strong>, alongside 1-year Facebook page management and engagement campaigns for <strong class="text-gray-900">Spa Vạn An (HCMC)</strong>.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldDark bg-surfaceSage p-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_insight">Commercial Insight</dt>
+                  <dd class="text-gray-800 mt-1 leading-relaxed" data-i18n="exp3_insight">Fashion buyers respond to aspirational visual cohesion, while local service brands win bookings through consistent educational posts and responsive inbox care.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Card 4: Digital Creator, Campus & Community -->
+          <article class="bg-white border border-hairline flex flex-col">
+            <div class="grid grid-cols-3 border-b border-hairline aspect-[16/10]">
+              <div class="relative overflow-hidden bg-emeraldDark border-r border-hairline">
+                <img src="assets/fb-ruven.jpg"
+                     alt="Ruven Wood Facebook Creator page with 1.6K followers"
+                     onerror="handleImageFallback(this, 'Ruven Wood 1.6K')"
+                     class="w-full h-full object-cover" />
+                <span class="absolute bottom-0 left-0 bg-emeraldDark text-white text-[10px] font-semibold px-2.5 py-1">Ruven Wood</span>
+              </div>
+              <div class="relative overflow-hidden bg-emeraldDark border-r border-hairline">
+                <img src="assets/jcc-club.jpg"
+                     alt="RMIT Japanese Culture Club team and recruitment campaign"
+                     onerror="handleImageFallback(this, 'RMIT JCC Team')"
+                     class="w-full h-full object-cover" />
+                <span class="absolute bottom-0 left-0 bg-emeraldDark text-white text-[10px] font-semibold px-2.5 py-1">RMIT JCC</span>
+              </div>
+              <div class="relative overflow-hidden bg-emeraldDark">
+                <img src="assets/charity.jpg"
+                     alt="Ấm Áp Bản Cao highland charity initiative"
+                     onerror="handleImageFallback(this, 'Ấm Áp Bản Cao')"
+                     class="w-full h-full object-cover" />
+                <span class="absolute bottom-0 left-0 bg-emeraldDark text-white text-[10px] font-semibold px-2.5 py-1">Ấm Áp Bản Cao</span>
+              </div>
+            </div>
+            <div class="p-7 sm:p-8 flex-1 flex flex-col">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-hairline">
+                <span class="text-xs font-bold uppercase tracking-[0.14em] text-emeraldBrand" data-i18n="exp4_cat">Community &amp; Purpose Leadership</span>
+                <span class="text-xs font-semibold text-gray-700" data-i18n="exp4_meta">1.6K Creator + Campus &amp; CSR</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-emeraldDark mb-5" data-i18n="exp4_title">Digital Creator, Campus &amp; Community</h3>
+
+              <dl class="space-y-4 text-sm">
+                <div class="border-l-2 border-gray-400 pl-4">
+                  <dt class="font-bold text-gray-900 text-xs uppercase tracking-wider" data-i18n="lbl_challenge">Challenge</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n="exp4_challenge">Grow niche Facebook creator reach while driving offline recruitment and social-impact participation across student communities.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldBrand pl-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_action">Action</dt>
+                  <dd class="text-gray-700 mt-1 leading-relaxed" data-i18n-html="exp4_action">Built the 1.6K-follower <strong class="text-gray-900">Ruven Wood</strong> creator page, spearheaded member recruitment for <strong class="text-gray-900">RMIT Japanese Culture Club (JCC)</strong>, and joined the <strong class="text-gray-900">Ấm Áp Bản Cao</strong> highland charity initiative.</dd>
+                </div>
+                <div class="border-l-2 border-emeraldDark bg-surfaceSage p-4">
+                  <dt class="font-bold text-emeraldDark text-xs uppercase tracking-wider" data-i18n="lbl_insight">Commercial Insight</dt>
+                  <dd class="text-gray-800 mt-1 leading-relaxed" data-i18n="exp4_insight">Shared cultural identity and authentic human purpose amplify organic word-of-mouth far beyond paid reach alone.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GENERATIVE AI APPAREL VIDEO PIPELINE -->
+    <section id="ai-lab" class="scroll-mt-24 py-20 lg:py-28 bg-emeraldDark text-white border-b border-hairlineDark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14 pb-8 border-b border-hairlineDark">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-mintFresh mb-2" data-i18n="ai_eyebrow">MarTech &amp; Generative AI Lab</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white leading-tight" data-i18n="ai_heading">
+              Generative AI Apparel Video Pipeline
+            </h2>
+            <p class="text-emerald-100/85 mt-3 leading-relaxed" data-i18n="ai_sub">
+              An end-to-end creative production workflow transforming static apparel references into localized lifestyle and heritage video creatives-built for rapid e-commerce testing.
+            </p>
+          </div>
+          <div class="border border-hairlineDark bg-[#04241C] px-6 py-5 max-w-md">
+            <p class="text-xs font-bold uppercase tracking-wider text-mintFresh mb-1.5" data-i18n="ai_roi_title">Commercial &amp; Ethical ROI</p>
+            <p class="text-xs sm:text-sm text-emerald-50/90 leading-relaxed" data-i18n="ai_roi_desc">
+              Cuts studio shoot overhead and accelerates creative A/B testing across demographics while maintaining transparent AI disclosure and strict brand-safety alignment.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pipeline Visual Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Step 01 -->
+          <div class="border border-hairlineDark bg-[#04241C] flex flex-col">
+            <div class="aspect-[3/4] bg-emeraldDark border-b border-hairlineDark overflow-hidden">
+              <img src="assets/ai-models.jpg"
+                   alt="Step 01: AI-generated male and female studio models"
+                   onerror="handleImageFallback(this, 'Step 01: AI Studio Models')"
+                   class="w-full h-full object-cover object-top" />
+            </div>
+            <div class="p-6 flex-1">
+              <span class="block text-xs font-bold uppercase tracking-[0.16em] text-mintFresh mb-2" data-i18n="ai_step1_tag">Step 01</span>
+              <h3 class="font-serif text-xl font-semibold text-white" data-i18n="ai_step1_title">AI Persona Generation</h3>
+              <p class="text-xs sm:text-sm text-emerald-100/80 mt-2 leading-relaxed" data-i18n="ai_step1_desc">
+                Consistent male and female studio virtual models engineered for target market relatability and clean lighting continuity.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="border border-hairlineDark bg-[#04241C] flex flex-col">
+            <div class="aspect-[3/4] bg-emeraldDark border-b border-hairlineDark overflow-hidden">
+              <img src="assets/ai-outfits.jpg"
+                   alt="Step 02: Selected affiliate apparel references"
+                   onerror="handleImageFallback(this, 'Step 02: Apparel References')"
+                   class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1">
+              <span class="block text-xs font-bold uppercase tracking-[0.16em] text-mintFresh mb-2" data-i18n="ai_step2_tag">Step 02</span>
+              <h3 class="font-serif text-xl font-semibold text-white" data-i18n="ai_step2_title">Affiliate Product Curation</h3>
+              <p class="text-xs sm:text-sm text-emerald-100/80 mt-2 leading-relaxed" data-i18n="ai_step2_desc">
+                High-margin apparel SKUs isolated with crisp fabric detail and silhouette references for accurate virtual garment transfer.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 03 (Male Output) -->
+          <div class="border border-hairlineDark bg-[#04241C] flex flex-col">
+            <div class="aspect-[3/4] bg-emeraldDark border-b border-hairlineDark overflow-hidden">
+              <img src="assets/ai-output-male.jpg"
+                   alt="Step 03: AI apparel video output featuring male urban look"
+                   onerror="handleImageFallback(this, 'Step 03: Male Urban Video')"
+                   class="w-full h-full object-cover object-top" />
+            </div>
+            <div class="p-6 flex-1">
+              <span class="block text-xs font-bold uppercase tracking-[0.16em] text-mintFresh mb-2" data-i18n="ai_step3_tag">Step 03</span>
+              <h3 class="font-serif text-xl font-semibold text-white" data-i18n="ai_step3_title">Male Urban Apparel Video Generation</h3>
+              <p class="text-xs sm:text-sm text-emerald-100/80 mt-2 leading-relaxed" data-i18n="ai_step3_desc">
+                Dynamic motion synthesis placing male menswear in modern street settings tailored for short-form Reels and TikTok hooks.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 03 (Female Output) -->
+          <div class="border border-hairlineDark bg-[#04241C] flex flex-col">
+            <div class="aspect-[3/4] bg-emeraldDark border-b border-hairlineDark overflow-hidden">
+              <img src="assets/ai-output-female.jpg"
+                   alt="Step 03: AI apparel video output featuring female traditional look"
+                   onerror="handleImageFallback(this, 'Step 03: Female Traditional Video')"
+                   class="w-full h-full object-cover object-top" />
+            </div>
+            <div class="p-6 flex-1">
+              <span class="block text-xs font-bold uppercase tracking-[0.16em] text-mintFresh mb-2" data-i18n="ai_step4_tag">Step 03</span>
+              <h3 class="font-serif text-xl font-semibold text-white" data-i18n="ai_step4_title">Female Traditional Apparel Video Generation</h3>
+              <p class="text-xs sm:text-sm text-emerald-100/80 mt-2 leading-relaxed" data-i18n="ai_step4_desc">
+                Culturally resonant female lookbook motion outputs blending Vietnamese heritage aesthetics with contemporary styling.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SELECTED STRATEGY CASE STUDIES (FILTERABLE TABS + CLICKABLE MODALS) -->
+    <section id="case-studies" class="scroll-mt-24 py-20 lg:py-28 bg-white border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-6 border-b border-hairline">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldBrand mb-2" data-i18n="cases_eyebrow">Strategic Portfolio</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-emeraldDark leading-tight" data-i18n="cases_heading">
+              Selected Strategy Case Studies
+            </h2>
+            <p class="text-gray-700 mt-3 leading-relaxed" data-i18n="cases_sub">
+              Select any engagement brief to inspect the commercial context, analytical frameworks, strategic output, and key takeaways.
+            </p>
+          </div>
+
+          <!-- Sharp Architectural Filter Tabs -->
+          <div id="case-filters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter case studies by discipline">
+            <button type="button" data-filter="All" data-i18n="filter_all" class="filter-btn active px-4 py-2 border border-emeraldDark text-xs font-semibold uppercase tracking-wider transition-colors bg-emeraldDark text-white">
+              All (9)
+            </button>
+            <button type="button" data-filter="MarTech & AI" data-i18n="filter_martech" class="filter-btn px-4 py-2 border border-hairline text-xs font-semibold uppercase tracking-wider transition-colors bg-white text-gray-700 hover:bg-surfaceSage hover:text-emeraldDark">
+              MarTech &amp; AI
+            </button>
+            <button type="button" data-filter="Data & Governance" data-i18n="filter_data" class="filter-btn px-4 py-2 border border-hairline text-xs font-semibold uppercase tracking-wider transition-colors bg-white text-gray-700 hover:bg-surfaceSage hover:text-emeraldDark">
+              Data &amp; Governance
+            </button>
+            <button type="button" data-filter="Media & IMC" data-i18n="filter_media" class="filter-btn px-4 py-2 border border-hairline text-xs font-semibold uppercase tracking-wider transition-colors bg-white text-gray-700 hover:bg-surfaceSage hover:text-emeraldDark">
+              Media &amp; IMC
+            </button>
+          </div>
+        </div>
+
+        <!-- Case Studies Grid -->
+        <div id="case-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Cards rendered via JS -->
+        </div>
+
+        <!-- Compact Continuous Upskilling Focus Callout -->
+        <div class="mt-12 bg-surfaceSage border border-hairline p-7 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="space-y-1.5 max-w-3xl">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-emeraldBrand" data-i18n="upskill_eyebrow">Continuous Upskilling Focus</p>
+            <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="upskill_heading">Deepening Full-Funnel Attribution &amp; Conversion</h3>
+            <p class="text-sm text-gray-700 leading-relaxed" data-i18n-html="upskill_desc">
+              Actively expanding technical fluency in <strong class="text-emeraldDark">GA4 multi-touch attribution, Technical SEO, and Conversion Rate Optimization (CRO)</strong> to connect top-of-funnel creative social execution directly to bottom-line revenue.
+            </p>
+          </div>
+          <span class="shrink-0 border border-emeraldBrand bg-white px-4 py-2 text-xs font-semibold uppercase tracking-wider text-emeraldDark" data-i18n="upskill_badge">
+            In Active Practice
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CORE COMPETENCIES MATRIX (6 CLEAN ARCHITECTURAL CARDS) -->
+    <section id="competencies" class="scroll-mt-24 py-20 lg:py-28 bg-warmGray border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-14">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldBrand mb-2" data-i18n="comp_eyebrow">Capability Architecture</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-emeraldDark leading-tight" data-i18n="comp_heading">
+            Core Professional Competencies
+          </h2>
+          <p class="text-gray-700 mt-3 leading-relaxed" data-i18n="comp_sub">
+            Six cross-functional capabilities grounded in verified commercial proof points, mindset evolution, and forward-looking growth priorities.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Competency 1 -->
+          <div class="bg-white border border-hairline p-7 sm:p-8 flex flex-col">
+            <div class="flex items-baseline justify-between pb-4 mb-5 border-b border-hairline">
+              <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="comp1_title">Digital &amp; AI Fluency</h3>
+              <span class="font-serif text-lg font-semibold text-emeraldBrand">01</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldBrand" data-i18n="lbl_proof">Proof Point</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp1_proof">Built a 3-step Generative AI apparel video pipeline and designed AR/AI retail roadmaps for Gentle Monster &amp; Spring Health.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-500" data-i18n="lbl_mindset">Mindset Shift</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp1_mindset">Moved from viewing AI as a novelty prompt tool to architecting repeatable, brand-safe creative workflows.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldDark" data-i18n="lbl_next">Next Focus</span>
+                <p class="text-gray-800 mt-1 leading-relaxed" data-i18n="comp1_next">Automating dynamic creative optimization (DCO) across Meta Ads and TikTok Shop.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Competency 2 -->
+          <div class="bg-white border border-hairline p-7 sm:p-8 flex flex-col">
+            <div class="flex items-baseline justify-between pb-4 mb-5 border-b border-hairline">
+              <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="comp2_title">Data-Informed Expertise</h3>
+              <span class="font-serif text-lg font-semibold text-emeraldBrand">02</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldBrand" data-i18n="lbl_proof">Proof Point</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp2_proof">Executed R logistic regression, Excel Solver optimization, Power BI dashboards, and Vinalink Meta Ads funnel diagnostics.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-500" data-i18n="lbl_mindset">Mindset Shift</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp2_mindset">Replaced intuition-led content guessing with hypothesis testing and quantitative segmentation.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldDark" data-i18n="lbl_next">Next Focus</span>
+                <p class="text-gray-800 mt-1 leading-relaxed" data-i18n="comp2_next">GA4 event-based attribution modeling, Technical SEO audits, and CRO experimentation.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Competency 3 -->
+          <div class="bg-white border border-hairline p-7 sm:p-8 flex flex-col">
+            <div class="flex items-baseline justify-between pb-4 mb-5 border-b border-hairline">
+              <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="comp3_title">Commercial Thinking</h3>
+              <span class="font-serif text-lg font-semibold text-emeraldBrand">03</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldBrand" data-i18n="lbl_proof">Proof Point</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp3_proof">Audited @ive._700 affiliate unit economics and exited low-conversion beauty links despite 40.2K+ follower reach.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-500" data-i18n="lbl_mindset">Mindset Shift</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp3_mindset">Learned to separate vanity engagement metrics from real purchase intent and margin viability.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldDark" data-i18n="lbl_next">Next Focus</span>
+                <p class="text-gray-800 mt-1 leading-relaxed" data-i18n="comp3_next">Customer Lifetime Value (LTV) vs. CAC modeling for omnichannel D2C brands.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Competency 4 -->
+          <div class="bg-white border border-hairline p-7 sm:p-8 flex flex-col">
+            <div class="flex items-baseline justify-between pb-4 mb-5 border-b border-hairline">
+              <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="comp4_title">Privacy-First Mindset</h3>
+              <span class="font-serif text-lg font-semibold text-emeraldBrand">04</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldBrand" data-i18n="lbl_proof">Proof Point</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp4_proof">Delivered SmartFleet &amp; HealthTech GDPR/AI liability advisory and evaluated clinical AI privacy safeguards for Spring Health.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-500" data-i18n="lbl_mindset">Mindset Shift</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp4_mindset">Treats data consent, algorithmic fairness, and AI transparency as brand trust assets rather than legal afterthoughts.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldDark" data-i18n="lbl_next">Next Focus</span>
+                <p class="text-gray-800 mt-1 leading-relaxed" data-i18n="comp4_next">First-party data CRM strategies for cookieless digital advertising.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Competency 5 -->
+          <div class="bg-white border border-hairline p-7 sm:p-8 flex flex-col">
+            <div class="flex items-baseline justify-between pb-4 mb-5 border-b border-hairline">
+              <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="comp5_title">Cross-Functional Ops</h3>
+              <span class="font-serif text-lg font-semibold text-emeraldBrand">05</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldBrand" data-i18n="lbl_proof">Proof Point</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp5_proof">Coordinated Hobby Horizon KOL/event ops, Mazano fashion teams, RMIT JCC recruitment, and cross-cultural frameworks.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-500" data-i18n="lbl_mindset">Mindset Shift</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp5_mindset">Evolved into a connector who aligns creative designers, technical analysts, and external partners around shared KPIs.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldDark" data-i18n="lbl_next">Next Focus</span>
+                <p class="text-gray-800 mt-1 leading-relaxed" data-i18n="comp5_next">Agile sprint leadership in regional APAC brand and MarTech teams.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Competency 6 -->
+          <div class="bg-white border border-hairline p-7 sm:p-8 flex flex-col">
+            <div class="flex items-baseline justify-between pb-4 mb-5 border-b border-hairline">
+              <h3 class="font-serif text-2xl font-semibold text-emeraldDark" data-i18n="comp6_title">Continuous Learning</h3>
+              <span class="font-serif text-lg font-semibold text-emeraldBrand">06</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldBrand" data-i18n="lbl_proof">Proof Point</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp6_proof">Self-funded practical Meta Ads training at Vinalink Academy alongside rapid skill mastery in R, Power BI, and AI tools.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-500" data-i18n="lbl_mindset">Mindset Shift</span>
+                <p class="text-gray-700 mt-1 leading-relaxed" data-i18n="comp6_mindset">Built sustainable learning loops that convert emerging platform shifts into tested playbooks without burnout.</p>
+              </div>
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-emeraldDark" data-i18n="lbl_next">Next Focus</span>
+                <p class="text-gray-800 mt-1 leading-relaxed" data-i18n="comp6_next">Expanding SQL querying and marketing automation workflows (HubSpot / Braze).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONSULTATION-STYLE CTA BANNER -->
+    <section id="contact" class="scroll-mt-24 cta-atmosphere text-white py-20 lg:py-28">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-mintFresh mb-3" data-i18n="cta_eyebrow">Ready to Contribute</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white leading-tight" data-i18n-html="cta_heading">
+          Looking for a Marketer Who Speaks Both <span class="text-mintFresh italic font-medium">Creative &amp; Tech</span>?
+        </h2>
+        <p class="text-white/95 text-base sm:text-lg mt-5 max-w-2xl mx-auto leading-relaxed" data-i18n="cta_sub">
+          Available for Digital Marketing, Performance Social, and MarTech Specialist roles in Ho Chi Minh City &amp; Hanoi. Let's discuss how I can bring structured execution and analytical rigor to your team.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+          <a href="mailto:khanhlinh27112005@gmail.com"
+             class="inline-flex items-center gap-2.5 bg-emeraldBrand hover:bg-emeraldLight text-white font-semibold px-7 py-4 rounded transition-colors">
+            khanhlinh27112005@gmail.com
+          </a>
+
+          <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-kh%C3%A1nh-linh-5060982bb/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwcCdIm3bRWOkiLlUoqjlRA%3D%3D"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 bg-white text-emeraldDark hover:bg-mintSoft font-semibold px-7 py-4 rounded transition-colors" data-i18n="cta_linkedin">
+            Connect on LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-emeraldDark text-emerald-100/80 border-t border-hairlineDark py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <p class="font-serif text-xl font-semibold text-white">Nguyễn Khánh Linh</p>
+        <p class="text-xs text-mintSoft/80 mt-1" data-i18n-html="footer_copy">&copy; 2026 Nguyễn Khánh Linh. Digital Marketing &amp; MarTech Specialist.</p>
+      </div>
+
+      <div class="max-w-xl text-xs leading-relaxed text-emerald-100/80 border border-hairlineDark bg-[#04241C] px-5 py-3.5" data-i18n-html="footer_ai">
+        <strong class="text-mintFresh font-semibold">AI-Use Acknowledgement:</strong> AI tools supported site layout, code generation, and copy refinement. All projects, visuals, and reflections were verified and authored by the candidate.
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL (Sharp Architectural 0px Panel) -->
+  <div id="case-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-emeraldDark/80 opacity-0 pointer-events-none transition-opacity duration-200"
+       role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="case-modal-panel" class="relative w-full max-w-2xl bg-white border border-emeraldDark overflow-hidden transform translate-y-3 opacity-0 transition-all duration-200 flex flex-col max-h-[90vh]">
+      <!-- Modal Header -->
+      <div class="bg-emeraldDark text-white px-6 py-5 flex items-start justify-between gap-4 border-b border-hairlineDark">
+        <div>
+          <div class="flex flex-wrap items-center gap-3 mb-2 text-xs">
+            <span id="modal-category" class="font-bold uppercase tracking-wider text-mintFresh">Category</span>
+            <span class="text-hairlineDark">|</span>
+            <span id="modal-domain" class="text-emerald-100/85 font-medium">Domain</span>
+          </div>
+          <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-semibold leading-snug">Case Study Title</h3>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Close case study modal"
+                class="p-2 text-emerald-200 hover:text-white hover:bg-emeraldDeep border border-hairlineDark transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 sm:p-8 overflow-y-auto modal-scroll space-y-6 text-sm">
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-emeraldBrand mb-1.5" data-i18n="modal_lbl_context">Context</h4>
+          <p id="modal-context" class="text-gray-700 leading-relaxed"></p>
+        </div>
+
+        <div class="bg-surfaceSage border border-hairline p-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-emeraldDark mb-1.5" data-i18n="modal_lbl_tools">Tools &amp; Frameworks</h4>
+          <p id="modal-tools" class="text-gray-800 font-medium leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-emeraldBrand mb-1.5" data-i18n="modal_lbl_output">Strategic Output</h4>
+          <p id="modal-output" class="text-gray-700 leading-relaxed"></p>
+        </div>
+
+        <div class="border-l-2 border-emeraldBrand bg-surfaceSage p-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-emeraldDark mb-1.5" data-i18n="modal_lbl_takeaway">Key Takeaway</h4>
+          <p id="modal-takeaway" class="text-gray-800 leading-relaxed"></p>
+        </div>
+
+        <div id="modal-recognition-wrap" class="hidden pt-1">
+          <div class="inline-block border border-emeraldDark bg-emeraldDark text-mintFresh px-3.5 py-2 text-xs font-semibold tracking-wide">
+            <span id="modal-recognition"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-surfaceSage border-t border-hairline px-6 py-4 flex items-center justify-between gap-4">
+        <button id="modal-prev-btn" type="button" class="text-xs font-semibold uppercase tracking-wider text-gray-700 hover:text-emeraldBrand inline-flex items-center gap-1.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg>
+          <span data-i18n="modal_prev">Previous</span>
+        </button>
+        <button id="modal-next-btn" type="button" class="text-xs font-semibold uppercase tracking-wider text-gray-700 hover:text-emeraldBrand inline-flex items-center gap-1.5">
+          <span data-i18n="modal_next">Next</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE APPLICATION & COMPLETE 5-LANGUAGE I18N SCRIPT -->
+  <script>
+    // =========================================================================
+    // 1. COMPLETE 5-LANGUAGE DICTIONARY (EN, VI, KO, ZH, JA)
+    // =========================================================================
+    const translations = {
+      en: {
+        doc_title: 'Nguyễn Khánh Linh — Digital Marketing & MarTech Specialist',
+        top_location: 'Hanoi City, Vietnam',
+        top_linkedin: 'LinkedIn Profile',
+        top_status: 'Open to Digital Marketing & MarTech Roles',
+        brand_subtitle: 'Digital Marketing & MarTech Specialist',
+        nav_about: 'About',
+        nav_experience: 'Experience',
+        nav_ailab: 'AI Lab',
+        nav_cases: 'Case Studies',
+        nav_competencies: 'Competencies',
+        nav_contact: 'Contact',
+        nav_cta: 'Get in Touch',
+        mob_about: 'About & Philosophy',
+        mob_experience: 'Experience Lab',
+        mob_ailab: 'Generative AI Lab',
+        mob_cases: 'Strategy Case Studies',
+        mob_competencies: 'Core Competencies',
+        mob_lang_label: 'Language',
+
+        hero_eyebrow: 'Business & Technology × Digital Marketing',
+        hero_headline: 'Bridging Creative Storytelling with <span class="text-mintFresh italic font-medium">AI &amp; Data-Driven</span> Growth',
+        hero_desc: 'Final-year Business &amp; Technology and Digital Marketing specialist in Ho Chi Minh City &amp; Hanoi—combining commercial rigor with hands-on execution across a <strong class="text-white font-semibold">40.2K-follower TikTok channel</strong>, multi-brand social operations, and <strong class="text-white font-semibold">R analytics &amp; generative AI</strong> workflows.',
+        hero_pillars: 'Creative Execution \u00A0·\u00A0 Technological Fluency \u00A0·\u00A0 Commercial Rigor',
+        hero_btn_cases: 'View Case Studies',
+        hero_btn_contact: 'Contact Me',
+
+        pillar1_title: 'Growth & Creator Lab',
+        pillar1_desc: 'Scaling organic TikTok audiences (40.2K+) and testing conversion psychology across short-form content formats.',
+        pillar1_cta: 'Explore Lab',
+        pillar2_title: 'Brand & Event Ops',
+        pillar2_desc: '1-year social operations, 3-month fashion marketing internship, and live event community activation.',
+        pillar2_cta: 'View Operations',
+        pillar3_title: 'MarTech & AI Workflow',
+        pillar3_desc: 'Generative AI video pipelines, AR retail concepts, and practical Meta Ads campaign execution.',
+        pillar3_cta: 'Inspect AI Pipeline',
+        pillar4_title: 'Analytics & Strategy',
+        pillar4_desc: 'Predictive modeling in R, Excel Solver optimization, Power BI dashboards, and ethical AI/GDPR governance.',
+        pillar4_cta: 'Browse Case Studies',
+
+        about_eyebrow: 'How I Deliver Value',
+        about_heading: 'A Hybrid Marketer Built for Modern MarTech Teams',
+        about_p1: 'Completing a dual focus in <strong class="text-gray-900">Business &amp; Technology</strong> and <strong class="text-gray-900">Digital Marketing</strong> at RMIT University Vietnam gave me a distinct operating advantage: I understand consumer storytelling from a brand perspective while speaking fluently in analytics, AI pipelines, and data governance.',
+        about_p2: 'Alongside strategic modeling, I pursued hands-on paid media execution through intensive <strong class="text-gray-900">Facebook Ads practical training at Vinalink Academy HCMC</strong>—mastering campaign architecture, pixel event setup, audience segmentation, and ROAS budget discipline.',
+        vinalink_eyebrow: 'Applied Paid Media',
+        vinalink_desc: 'Intensive Facebook Ads workshop translating marketing objectives into live Meta Ads Manager setups, audience testing trees, and ROAS-focused creative diagnostics.',
+        phil_eyebrow: 'Core Work Philosophy',
+        phil_heading: 'Why Work With Me',
+        phil_1_title: 'Strategic Tech Deployment',
+        phil_1_desc: 'I don\'t build heavy software from scratch—I bridge business goals and technical teams (<span class="italic">network of competence</span>) to deploy AI, AR, and analytics where they drive measurable ROI.',
+        phil_2_title: 'Conversion Over Vanity Metrics',
+        phil_2_desc: 'Creative reach means little without purchase intent and unit-economics discipline. If an organic format generates views without commercial conversion, I diagnose the gap and pivot fast.',
+        phil_3_title: 'Sustainable High Performance',
+        phil_3_desc: 'Structured campaign workflows, realistic sprint pacing, and cognitive balance prevent creative burnout—ensuring consistent execution quality across fast-moving agency and in-house timelines.',
+
+        exp_eyebrow: 'Real-World Marketing Lab',
+        exp_heading: 'Proven Execution Across Creator Channels, Events & Brands',
+        exp_sub: 'Every initiative below reflects live market execution—structured around the commercial challenge, tactical action, and strategic business insight retained.',
+        lbl_challenge: 'Challenge',
+        lbl_action: 'Action',
+        lbl_insight: 'Commercial Insight',
+
+        exp1_cat: 'Creator Growth & Affiliate',
+        exp1_meta: '@ive._70 · 40.2K Followers · 396.4K Likes',
+        exp1_title: 'TikTok Creator & Affiliate Lab',
+        exp1_challenge: 'Build an organic community from zero and test whether animated storytelling could convert directly into beauty affiliate revenue.',
+        exp1_action: 'Scaled <strong class="text-gray-900">@ive._70</strong> to 40.2K followers and 396.4K likes via custom mascot storytelling, interactive Q&amp;A formats, and structured affiliate link tests.',
+        exp1_insight: 'Diagnosed why animated tutorials drove high reach but low purchase intent (lack of physical product demos and trust proof) and exited low-margin affiliate testing early.',
+
+        exp2_cat: 'Event & Community Marketing',
+        exp2_meta: 'Certified Team · Nov 2–3, 2024',
+        exp2_title: 'Hobby Horizon - Escape Velocity',
+        exp2_challenge: 'Mobilize high-intent cosplayer and pop-culture audiences on a lean event marketing budget with tight pre-event timelines.',
+        exp2_action: 'Sourced international niche KOLs, produced promo assets, executed Facebook group seeding, managed real-time Messenger community funnels, and captured post-event photography.',
+        exp2_insight: 'Subculture communities convert significantly stronger through peer-led Facebook group seeding and direct Messenger touchpoints than broad generic ads.',
+
+        exp3_cat: 'In-House & Agency Operations',
+        exp3_meta: '3-Mo Intern + 1-Yr Social Ops',
+        exp3_title: 'Brand Social Ops - Mazano & Spa Vạn An',
+        exp3_challenge: 'Maintain consistent brand aesthetics and local customer engagement across two distinct verticals: seasonal fashion retail and wellness services.',
+        exp3_action: 'Completed a 3-month fashion marketing internship producing lookbook visuals for <strong class="text-gray-900">Mazano</strong>, alongside 1-year Facebook page management and engagement campaigns for <strong class="text-gray-900">Spa Vạn An (HCMC)</strong>.',
+        exp3_insight: 'Fashion buyers respond to aspirational visual cohesion, while local service brands win bookings through consistent educational posts and responsive inbox care.',
+
+        exp4_cat: 'Community & Purpose Leadership',
+        exp4_meta: '1.6K Creator + Campus & CSR',
+        exp4_title: 'Digital Creator, Campus & Community',
+        exp4_challenge: 'Grow niche Facebook creator reach while driving offline recruitment and social-impact participation across student communities.',
+        exp4_action: 'Built the 1.6K-follower <strong class="text-gray-900">Ruven Wood</strong> creator page, spearheaded member recruitment for <strong class="text-gray-900">RMIT Japanese Culture Club (JCC)</strong>, and joined the <strong class="text-gray-900">Ấm Áp Bản Cao</strong> highland charity initiative.',
+        exp4_insight: 'Shared cultural identity and authentic human purpose amplify organic word-of-mouth far beyond paid reach alone.',
+
+        ai_eyebrow: 'MarTech & Generative AI Lab',
+        ai_heading: 'Generative AI Apparel Video Pipeline',
+        ai_sub: 'An end-to-end creative production workflow transforming static apparel references into localized lifestyle and heritage video creatives—built for rapid e-commerce testing.',
+        ai_roi_title: 'Commercial & Ethical ROI',
+        ai_roi_desc: 'Cuts studio shoot overhead and accelerates creative A/B testing across demographics while maintaining transparent AI disclosure and strict brand-safety alignment.',
+        ai_step1_tag: 'Step 01',
+        ai_step1_title: 'AI Persona Generation',
+        ai_step1_desc: 'Consistent male and female studio virtual models engineered for target market relatability and clean lighting continuity.',
+        ai_step2_tag: 'Step 02',
+        ai_step2_title: 'Affiliate Product Curation',
+        ai_step2_desc: 'High-margin apparel SKUs isolated with crisp fabric detail and silhouette references for accurate virtual garment transfer.',
+        ai_step3_tag: 'Step 03',
+        ai_step3_title: 'Male Urban Apparel Video Generation',
+        ai_step3_desc: 'Dynamic motion synthesis placing male menswear in modern street settings tailored for short-form Reels and TikTok hooks.',
+        ai_step4_tag: 'Step 03',
+        ai_step4_title: 'Female Traditional Apparel Video Generation',
+        ai_step4_desc: 'Culturally resonant female lookbook motion outputs blending Vietnamese heritage aesthetics with contemporary styling.',
+
+        cases_eyebrow: 'Strategic Portfolio',
+        cases_heading: 'Selected Strategy Case Studies',
+        cases_sub: 'Select any engagement brief to inspect the commercial context, analytical frameworks, strategic output, and key takeaways.',
+        filter_all: 'All (9)',
+        filter_martech: 'MarTech & AI',
+        filter_data: 'Data & Governance',
+        filter_media: 'Media & IMC',
+        case_cta: 'Inspect Strategy Brief',
+
+        upskill_eyebrow: 'Continuous Upskilling Focus',
+        upskill_heading: 'Deepening Full-Funnel Attribution & Conversion',
+        upskill_desc: 'Actively expanding technical fluency in <strong class="text-emeraldDark">GA4 multi-touch attribution, Technical SEO, and Conversion Rate Optimization (CRO)</strong> to connect top-of-funnel creative social execution directly to bottom-line revenue.',
+        upskill_badge: 'In Active Practice',
+
+        comp_eyebrow: 'Capability Architecture',
+        comp_heading: 'Core Professional Competencies',
+        comp_sub: 'Six cross-functional capabilities grounded in verified commercial proof points, mindset evolution, and forward-looking growth priorities.',
+        lbl_proof: 'Proof Point',
+        lbl_mindset: 'Mindset Shift',
+        lbl_next: 'Next Focus',
+
+        comp1_title: 'Digital & AI Fluency',
+        comp1_proof: 'Built a 3-step Generative AI apparel video pipeline and designed AR/AI retail roadmaps for Gentle Monster & Spring Health.',
+        comp1_mindset: 'Moved from viewing AI as a novelty prompt tool to architecting repeatable, brand-safe creative workflows.',
+        comp1_next: 'Automating dynamic creative optimization (DCO) across Meta Ads and TikTok Shop.',
+
+        comp2_title: 'Data-Informed Expertise',
+        comp2_proof: 'Executed R logistic regression, Excel Solver optimization, Power BI dashboards, and Vinalink Meta Ads funnel diagnostics.',
+        comp2_mindset: 'Replaced intuition-led content guessing with hypothesis testing and quantitative segmentation.',
+        comp2_next: 'GA4 event-based attribution modeling, Technical SEO audits, and CRO experimentation.',
+
+        comp3_title: 'Commercial Thinking',
+        comp3_proof: 'Audited @ive._700 affiliate unit economics and exited low-conversion beauty links despite 40.2K+ follower reach.',
+        comp3_mindset: 'Learned to separate vanity engagement metrics from real purchase intent and margin viability.',
+        comp3_next: 'Customer Lifetime Value (LTV) vs. CAC modeling for omnichannel D2C brands.',
+
+        comp4_title: 'Privacy-First Mindset',
+        comp4_proof: 'Delivered SmartFleet & HealthTech GDPR/AI liability advisory and evaluated clinical AI privacy safeguards for Spring Health.',
+        comp4_mindset: 'Treats data consent, algorithmic fairness, and AI transparency as brand trust assets rather than legal afterthoughts.',
+        comp4_next: 'First-party data CRM strategies for cookieless digital advertising.',
+
+        comp5_title: 'Cross-Functional Ops',
+        comp5_proof: 'Coordinated Hobby Horizon KOL/event ops, Mazano fashion teams, RMIT JCC recruitment, and cross-cultural frameworks.',
+        comp5_mindset: 'Evolved into a connector who aligns creative designers, technical analysts, and external partners around shared KPIs.',
+        comp5_next: 'Agile sprint leadership in regional APAC brand and MarTech teams.',
+
+        comp6_title: 'Continuous Learning',
+        comp6_proof: 'Self-funded practical Meta Ads training at Vinalink Academy alongside rapid skill mastery in R, Power BI, and AI tools.',
+        comp6_mindset: 'Built sustainable learning loops that convert emerging platform shifts into tested playbooks without burnout.',
+        comp6_next: 'Expanding SQL querying and marketing automation workflows (HubSpot / Braze).',
+
+        cta_eyebrow: 'Ready to Contribute',
+        cta_heading: 'Looking for a Marketer Who Speaks Both <span class="text-mintFresh italic font-medium">Creative &amp; Tech</span>?',
+        cta_sub: 'Available for Digital Marketing, Performance Social, and MarTech Specialist roles in Ho Chi Minh City & Hanoi. Let\'s discuss how I can bring structured execution and analytical rigor to your team.',
+        cta_linkedin: 'Connect on LinkedIn',
+        footer_copy: '&copy; 2026 Nguyễn Khánh Linh. Digital Marketing &amp; MarTech Specialist.',
+        footer_ai: '<strong class="text-mintFresh font-semibold">AI-Use Acknowledgement:</strong> AI tools supported site layout, code generation, and copy refinement. All projects, visuals, and reflections were verified and authored by the candidate.',
+
+        modal_lbl_context: 'Context',
+        modal_lbl_tools: 'Tools & Frameworks',
+        modal_lbl_output: 'Strategic Output',
+        modal_lbl_takeaway: 'Key Takeaway',
+        modal_prev: 'Previous',
+        modal_next: 'Next'
+      },
+
+      vi: {
+        doc_title: 'Nguyễn Khánh Linh — Chuyên viên Digital Marketing & MarTech',
+        top_location: 'Thành phố Hà Nội, Việt Nam',
+        top_linkedin: 'Hồ sơ LinkedIn',
+        top_status: 'Sẵn sàng cho các vị trí Digital Marketing & MarTech',
+        brand_subtitle: 'Chuyên viên Digital Marketing & MarTech',
+        nav_about: 'Giới thiệu',
+        nav_experience: 'Kinh nghiệm',
+        nav_ailab: 'Phòng Lab AI',
+        nav_cases: 'Dự án chiến lược',
+        nav_competencies: 'Năng lực',
+        nav_contact: 'Liên hệ',
+        nav_cta: 'Liên hệ ngay',
+        mob_about: 'Giới thiệu & Triết lý làm việc',
+        mob_experience: 'Thực chiến Marketing',
+        mob_ailab: 'Quy trình AI Tạo sinh',
+        mob_cases: 'Dự án Chiến lược',
+        mob_competencies: 'Năng lực Cốt lõi',
+        mob_lang_label: 'Ngôn ngữ',
+
+        hero_eyebrow: 'Kinh doanh & Công nghệ × Digital Marketing',
+        hero_headline: 'Kết nối Kể chuyện Sáng tạo với <span class="text-mintFresh italic font-medium">AI &amp; Tăng trưởng</span> Dựa trên Dữ liệu',
+        hero_desc: 'Chuyên viên Kinh doanh &amp; Công nghệ và Digital Marketing năm cuối tại TP. Hồ Chí Minh &amp; Hà Nội—kết hợp tư duy thương mại sắc bén với thực chiến xây dựng kênh <strong class="text-white font-semibold">TikTok 40.2K người theo dõi</strong>, vận hành mạng xã hội đa thương hiệu và ứng dụng <strong class="text-white font-semibold">phân tích dữ liệu R cùng AI tạo sinh</strong>.',
+        hero_pillars: 'Thực thi Sáng tạo \u00A0·\u00A0 Thành thạo Công nghệ \u00A0·\u00A0 Kỷ luật Thương mại',
+        hero_btn_cases: 'Xem Dự án Chiến lược',
+        hero_btn_contact: 'Liên hệ với tôi',
+
+        pillar1_title: 'Tăng trưởng & Sáng tạo',
+        pillar1_desc: 'Phát triển tệp khán giả TikTok tự nhiên (40.2K+) và kiểm chứng tâm lý chuyển đổi qua video ngắn.',
+        pillar1_cta: 'Khám phá thực chiến',
+        pillar2_title: 'Vận hành Thương hiệu & Sự kiện',
+        pillar2_desc: '1 năm quản trị fanpage, 3 tháng thực tập marketing thời trang và điều phối chiến dịch sự kiện thực tế.',
+        pillar2_cta: 'Xem vận hành',
+        pillar3_title: 'Quy trình MarTech & AI',
+        pillar3_desc: 'Sản xuất video thời trang bằng AI tạo sinh, giải pháp bán lẻ AR và triển khai quảng cáo Meta Ads.',
+        pillar3_cta: 'Xem quy trình AI',
+        pillar4_title: 'Phân tích & Chiến lược',
+        pillar4_desc: 'Mô hình dự báo trên R, tối ưu hóa bằng Excel Solver, báo cáo Power BI và quản trị dữ liệu GDPR/AI.',
+        pillar4_cta: 'Xem Case Studies',
+
+        about_eyebrow: 'Cách tôi tạo ra giá trị',
+        about_heading: 'Nhân sự Marketing Lai ghép cho Đội ngũ MarTech Hiện đại',
+        about_p1: 'Chương trình đào tạo song ngành <strong class="text-gray-900">Kinh doanh &amp; Công nghệ</strong> kết hợp <strong class="text-gray-900">Digital Marketing</strong> tại RMIT University Vietnam mang lại cho tôi lợi thế vận hành khác biệt: thấu hiểu câu chuyện người tiêu dùng ở góc độ thương hiệu, đồng thời giao tiếp trôi chảy về phân tích dữ liệu, quy trình AI và quản trị bảo mật.',
+        about_p2: 'Song hành cùng hoạch định chiến lược, tôi chủ động rèn luyện thực thi quảng cáo trả phí chuyên sâu qua khóa <strong class="text-gray-900">thực hành Facebook Ads tại Vinalink Academy TP.HCM</strong>—nắm vững cấu trúc chiến dịch, thiết lập pixel đo lường, phân nhóm tệp đối tượng và kỷ luật ngân sách theo ROAS.',
+        vinalink_eyebrow: 'Thực chiến Paid Media',
+        vinalink_desc: 'Khóa thực hành Facebook Ads chuyên sâu chuyển hóa mục tiêu kinh doanh thành cấu trúc Meta Ads Manager thực tế, cây thử nghiệm đối tượng và chẩn đoán sáng tạo theo ROAS.',
+        phil_eyebrow: 'Triết lý làm việc cốt lõi',
+        phil_heading: 'Giá trị tôi mang lại',
+        phil_1_title: 'Triển khai Công nghệ Chiến lược',
+        phil_1_desc: 'Tôi không lập trình phần mềm cồng kềnh từ đầu—tôi đóng vai trò cầu nối giữa mục tiêu kinh doanh và đội ngũ kỹ thuật (<span class="italic">mạng lưới năng lực</span>) để đưa AI, AR và phân tích dữ liệu vào đúng điểm tạo ROI đo lường được.',
+        phil_2_title: 'Ưu tiên Chuyển đổi thay vì Chỉ số Ảo',
+        phil_2_desc: 'Lượt tiếp cận lớn không có nhiều ý nghĩa nếu thiếu ý định mua hàng và kỷ luật kinh tế đơn vị. Khi một định dạng nội dung đạt lượt xem cao nhưng chuyển đổi thấp, tôi phân tích nguyên nhân gốc rễ và xoay trục nhanh.',
+        phil_3_title: 'Hiệu suất Bền vững & Kỷ luật',
+        phil_3_desc: 'Quy trình chiến dịch bài bản, nhịp độ sprint hợp lý và sự cân bằng nhận thức giúp phòng ngừa kiệt sức sáng tạo—đảm bảo chất lượng thực thi ổn định trong môi trường agency lẫn doanh nghiệp.',
+
+        exp_eyebrow: 'Phòng Lab Thực chiến Marketing',
+        exp_heading: 'Thực thi Kiểm chứng qua Kênh Sáng tạo, Sự kiện & Thương hiệu',
+        exp_sub: 'Mỗi dự án dưới đây là quá trình va chạm thị trường thực tế—được hệ thống hóa theo bài toán thương mại, hành động triển khai và góc nhìn kinh doanh đúc kết.',
+        lbl_challenge: 'Thách thức',
+        lbl_action: 'Hành động',
+        lbl_insight: 'Góc nhìn Thương mại',
+
+        exp1_cat: 'Tăng trưởng Kênh & Affiliate',
+        exp1_meta: '@ive._70 · 40.2K Người theo dõi · 396.4K Lượt thích',
+        exp1_title: 'Phòng Lab Sáng tạo TikTok & Affiliate',
+        exp1_challenge: 'Xây dựng cộng đồng tự nhiên từ con số 0 và kiểm chứng liệu nội dung kể chuyện hoạt hình có thể chuyển đổi trực tiếp sang doanh thu tiếp thị liên kết mỹ phẩm hay không.',
+        exp1_action: 'Phát triển kênh <strong class="text-gray-900">@ive._70</strong> đạt 40.2K người theo dõi và 396.4K lượt thích bằng chuỗi kể chuyện nhân vật linh vật, hỏi đáp tương tác và thử nghiệm gắn link affiliate có cấu trúc.',
+        exp1_insight: 'Phát hiện nguyên nhân video hướng dẫn dạng hoạt hình đạt tiếp cận cao nhưng ý định mua thấp (thiếu trải nghiệm sản phẩm thật và bằng chứng tin cậy), từ đó dừng sớm mảng affiliate biên lợi nhuận thấp.',
+
+        exp2_cat: 'Marketing Sự kiện & Cộng đồng',
+        exp2_meta: 'Chứng nhận Đội ngũ · 2–3/11/2024',
+        exp2_title: 'Hobby Horizon - Escape Velocity',
+        exp2_challenge: 'Thu hút tệp khán giả cosplayer và văn hóa đại chúng có ý định tham gia cao với ngân sách marketing sự kiện tinh gọn và tiến độ gấp rút.',
+        exp2_action: 'Tìm kiếm KOL ngách quốc tế, sản xuất ấn phẩm truyền thông, seeding hội nhóm Facebook mục tiêu, vận hành phễu chăm sóc Messenger thời gian thực và chụp ảnh tư liệu hậu sự kiện.',
+        exp2_insight: 'Các cộng đồng tiểu văn hóa chuyển đổi vượt trội thông qua seeding ngang hàng trong hội nhóm chuyên biệt và tương tác trực tiếp qua Messenger thay vì quảng cáo đại trà.',
+
+        exp3_cat: 'Vận hành Doanh nghiệp & Agency',
+        exp3_meta: 'Thực tập 3 tháng + Vận hành 1 năm',
+        exp3_title: 'Vận hành Social - Mazano & Spa Vạn An',
+        exp3_challenge: 'Duy trì thẩm mỹ thương hiệu nhất quán và tương tác khách hàng địa phương ở hai ngành hàng khác biệt: bán lẻ thời trang theo mùa và dịch vụ chăm sóc sức khỏe.',
+        exp3_action: 'Hoàn thành kỳ thực tập marketing thời trang 3 tháng sản xuất hình ảnh lookbook cho <strong class="text-gray-900">Mazano</strong>, song song quản trị fanpage 1 năm và triển khai chiến dịch tương tác cho <strong class="text-gray-900">Spa Vạn An (TP.HCM)</strong>.',
+        exp3_insight: 'Khách hàng thời trang bị thuyết phục bởi tính đồng bộ thị giác giàu cảm hứng, trong khi thương hiệu dịch vụ địa phương chốt lịch hẹn nhờ bài viết kiến thức đều đặn và phản hồi inbox tận tâm.',
+
+        exp4_cat: 'Cộng đồng & Dự án Xã hội',
+        exp4_meta: 'Kênh 1.6K + Câu lạc bộ & CSR',
+        exp4_title: 'Sáng tạo Nội dung, Sinh viên & Cộng đồng',
+        exp4_challenge: 'Mở rộng độ phủ trang sáng tạo Facebook ngách đồng thời thúc đẩy tuyển thành viên trực tiếp và gắn kết hoạt động thiện nguyện cộng đồng.',
+        exp4_action: 'Xây dựng trang sáng tạo <strong class="text-gray-900">Ruven Wood</strong> đạt 1.6K người theo dõi, dẫn dắt chiến dịch tuyển thành viên cho <strong class="text-gray-900">RMIT Japanese Culture Club (JCC)</strong> và tham gia dự án thiện nguyện vùng cao <strong class="text-gray-900">Ấm Áp Bản Cao</strong>.',
+        exp4_insight: 'Bản sắc văn hóa chung và mục đích nhân văn chân thực giúp khuếch đại truyền miệng tự nhiên mạnh mẽ hơn nhiều so với chỉ phụ thuộc vào ngân sách trả phí.',
+
+        ai_eyebrow: 'Phòng Lab MarTech & AI Tạo sinh',
+        ai_heading: 'Quy trình Sản xuất Video Thời trang bằng AI Tạo sinh',
+        ai_sub: 'Quy trình sáng tạo khép kín chuyển đổi hình ảnh sản phẩm tĩnh thành video phong cách sống đô thị và di sản bản địa—tối ưu cho thử nghiệm thương mại điện tử tốc độ cao.',
+        ai_roi_title: 'Hiệu quả Thương mại & Đạo đức AI',
+        ai_roi_desc: 'Cắt giảm chi phí quay chụp studio và tăng tốc thử nghiệm A/B đa phân khúc, đồng thời đảm bảo minh bạch gắn nhãn AI và tuân thủ an toàn thương hiệu.',
+        ai_step1_tag: 'Bước 01',
+        ai_step1_title: 'Khởi tạo Người mẫu AI',
+        ai_step1_desc: 'Tạo lập người mẫu ảo nam và nữ đồng nhất bối cảnh studio, tối ưu mức độ gần gũi với thị trường mục tiêu và ánh sáng ổn định.',
+        ai_step2_tag: 'Bước 02',
+        ai_step2_title: 'Tuyển chọn Trang phục Affiliate',
+        ai_step2_desc: 'Chọn lọc các mã trang phục biên lợi nhuận cao với chi tiết chất liệu và phom dáng rõ nét để chuyển tải chuẩn xác lên người mẫu ảo.',
+        ai_step3_tag: 'Bước 03',
+        ai_step3_title: 'Tạo Video Trang Phục Đô thị Nam',
+        ai_step3_desc: 'Tạo chuyển động sống động đặt trang phục nam trong bối cảnh đường phố hiện đại, tối ưu điểm chạm 3 giây đầu trên Reels và TikTok.',
+        ai_step4_tag: 'Bước 03',
+        ai_step4_title: 'Tạo Video Trang Phục Truyền Thống Nữ',
+        ai_step4_desc: 'Xuất bản video lookbook nữ mang đậm nét giao thoa giữa thẩm mỹ di sản Việt Nam và phong cách đương đại.',
+
+        cases_eyebrow: 'Danh mục Chiến lược',
+        cases_heading: 'Các Dự án Chiến lược Tiêu biểu',
+        cases_sub: 'Nhấn vào từng hồ sơ dự án để xem chi tiết bối cảnh thương mại, công cụ phân tích, giải pháp đề xuất và bài học cốt lõi.',
+        filter_all: 'Tất cả (9)',
+        filter_martech: 'MarTech & AI',
+        filter_data: 'Dữ liệu & Quản trị',
+        filter_media: 'Truyền thông & IMC',
+        case_cta: 'Xem Chi tiết Chiến lược',
+
+        upskill_eyebrow: 'Trọng tâm Nâng cao Năng lực',
+        upskill_heading: 'Chuyên sâu Đo lường Đa điểm chạm & Tối ưu Chuyển đổi',
+        upskill_desc: 'Chủ động nâng cao năng lực kỹ thuật về <strong class="text-emeraldDark">phân bổ đa kênh GA4, Technical SEO và Tối ưu hóa Tỷ lệ Chuyển đổi (CRO)</strong> nhằm kết nối trực tiếp hiệu quả sáng tạo mạng xã hội với doanh thu thực tế.',
+        upskill_badge: 'Đang thực hành chuyên sâu',
+
+        comp_eyebrow: 'Cấu trúc Năng lực',
+        comp_heading: 'Năng lực Chuyên môn Cốt lõi',
+        comp_sub: 'Sáu trụ cột năng lực liên phòng ban được chứng minh qua dự án thực tế, bước chuyển tư duy và định hướng phát triển tiếp theo.',
+        lbl_proof: 'Bằng chứng Thực tế',
+        lbl_mindset: 'Chuyển đổi Tư duy',
+        lbl_next: 'Mục tiêu Tiếp theo',
+
+        comp1_title: 'Thành thạo Số & AI',
+        comp1_proof: 'Xây dựng quy trình video thời trang AI 3 bước và thiết kế lộ trình bán lẻ AR/AI cho Gentle Monster & Spring Health.',
+        comp1_mindset: 'Chuyển từ dùng AI như công cụ thử nghiệm rời rạc sang kiến trúc quy trình sáng tạo chuẩn hóa, an toàn cho thương hiệu.',
+        comp1_next: 'Tự động hóa tối ưu sáng tạo động (DCO) trên Meta Ads và TikTok Shop.',
+
+        comp2_title: 'Chuyên môn Dựa trên Dữ liệu',
+        comp2_proof: 'Thực hiện hồi quy logistic trên R, tối ưu Excel Solver, dashboard Power BI và chẩn đoán phễu Meta Ads tại Vinalink.',
+        comp2_mindset: 'Thay thế phán đoán cảm tính trong sáng tạo nội dung bằng kiểm định giả thuyết và phân khúc định lượng.',
+        comp2_next: 'Mô hình hóa phân bổ sự kiện GA4, kiểm toán Technical SEO và thử nghiệm CRO.',
+
+        comp3_title: 'Tư duy Thương mại',
+        comp3_proof: 'Đánh giá hiệu quả kinh tế đơn vị cho kênh @ive._700 và chủ động dừng link affiliate chuyển đổi thấp dù kênh đạt 40.2K+ follower.',
+        comp3_mindset: 'Tách bạch rạch ròi giữa chỉ số tương tác bề nổi với ý định mua hàng thật và tính khả thi lợi nhuận.',
+        comp3_next: 'Xây dựng mô hình Giá trị Vòng đời Khách hàng (LTV) so với Chi phí Thu hút (CAC) cho thương hiệu D2C đa kênh.',
+
+        comp4_title: 'Tư duy Bảo mật & Đạo đức',
+        comp4_proof: 'Tư vấn tuân thủ GDPR/trách nhiệm AI xuyên biên giới cho SmartFleet & HealthTech và thẩm định an toàn AI lâm sàng cho Spring Health.',
+        comp4_mindset: 'Xem sự đồng thuận dữ liệu, tính công bằng thuật toán và minh bạch AI là tài sản niềm tin thương hiệu.',
+        comp4_next: 'Chiến lược dữ liệu bên thứ nhất (First-party CRM) trong kỷ nguyên quảng cáo không cookie.',
+
+        comp5_title: 'Điều phối Liên phòng ban',
+        comp5_proof: 'Điều phối KOL/sự kiện Hobby Horizon, đội ngũ thời trang Mazano, tuyển quân RMIT JCC và áp dụng khung giao tiếp đa văn hóa.',
+        comp5_mindset: 'Trở thành nhân tố kết nối giúp đồng bộ đội thiết kế sáng tạo, chuyên viên phân tích và đối tác bên ngoài theo KPI chung.',
+        comp5_next: 'Điều phối sprint linh hoạt (Agile) trong các đội ngũ thương hiệu và MarTech khu vực APAC.',
+
+        comp6_title: 'Học tập Thích ứng Liên tục',
+        comp6_proof: 'Tự đầu tư khóa thực chiến Meta Ads tại Vinalink Academy song song làm chủ nhanh R, Power BI và bộ công cụ AI.',
+        comp6_mindset: 'Thiết lập vòng lặp học tập bền vững giúp chuyển hóa thay đổi thuật toán thành cẩm nang thực thi mà không quá tải.',
+        comp6_next: 'Mở rộng truy vấn SQL và tự động hóa quy trình marketing (HubSpot / Braze).',
+
+        cta_eyebrow: 'Sẵn sàng Đóng góp',
+        cta_heading: 'Bạn đang tìm Marketer am hiểu cả <span class="text-mintFresh italic font-medium">Sáng tạo &amp; Công nghệ</span>?',
+        cta_sub: 'Sẵn sàng đảm nhận các vị trí Digital Marketing, Performance Social và MarTech Specialist tại TP. Hồ Chí Minh & Hà Nội. Hãy trao đổi về cách tôi có thể mang lại sự thực thi kỷ luật và tư duy dữ liệu cho đội ngũ của bạn.',
+        cta_linkedin: 'Kết nối qua LinkedIn',
+        footer_copy: '&copy; 2026 Nguyễn Khánh Linh. Chuyên viên Digital Marketing &amp; MarTech.',
+        footer_ai: '<strong class="text-mintFresh font-semibold">Tuyên bố Sử dụng AI:</strong> Các công cụ AI đã hỗ trợ bố cục trang web, sinh mã nguồn và tinh chỉnh câu chữ. Toàn bộ dự án, hình ảnh và chiêm nghiệm đều được ứng viên xác thực và tự biên soạn.',
+
+        modal_lbl_context: 'Bối cảnh',
+        modal_lbl_tools: 'Công cụ & Khung phân tích',
+        modal_lbl_output: 'Giải pháp Chiến lược',
+        modal_lbl_takeaway: 'Bài học Cốt lõi',
+        modal_prev: 'Dự án trước',
+        modal_next: 'Dự án tiếp'
+      },
+
+      ko: {
+        doc_title: 'Nguyễn Khánh Linh — 디지털 마케팅 & 마테크 스페셜리스트',
+        top_location: '베트남 하노이',
+        top_linkedin: 'LinkedIn 프로필',
+        top_status: '디지털 마케팅 및 마테크 포지션 지원 가능',
+        brand_subtitle: '디지털 마케팅 & 마테크 스페셜리스트',
+        nav_about: '소개',
+        nav_experience: '실무 경험',
+        nav_ailab: 'AI 랩',
+        nav_cases: '전략 사례',
+        nav_competencies: '핵심 역량',
+        nav_contact: '문의',
+        nav_cta: '연락하기',
+        mob_about: '소개 및 업무 철학',
+        mob_experience: '실전 마케팅 랩',
+        mob_ailab: '생성형 AI 파이프라인',
+        mob_cases: '전략 케이스 스터디',
+        mob_competencies: '핵심 직무 역량',
+        mob_lang_label: '언어 선택',
+
+        hero_eyebrow: '비즈니스 & 테크놀로지 × 디지털 마케팅',
+        hero_headline: '크리에이티브 스토리텔링과 <span class="text-mintFresh italic font-medium">AI · 데이터 기반</span> 성장의 연결',
+        hero_desc: '호치민 및 하노이 기반의 비즈니스 &amp; 테크놀로지·디지털 마케팅 전공 스페셜리스트입니다. <strong class="text-white font-semibold">40.2K 팔로워 TikTok 채널</strong> 성장, 다수 브랜드 소셜 운영, <strong class="text-white font-semibold">R 데이터 분석 및 생성형 AI</strong> 워크플로우 실행을 통해 상업적 성과를 만들어냅니다.',
+        hero_pillars: '크리에이티브 실행력 \u00A0·\u00A0 기술 활용 역량 \u00A0·\u00A0 비즈니스 엄밀성',
+        hero_btn_cases: '전략 사례 보기',
+        hero_btn_contact: '연락하기',
+
+        pillar1_title: '그로스 & 크리에이터 랩',
+        pillar1_desc: '오가닉 TikTok 오디언스(40.2K+) 확장 및 숏폼 콘텐츠 전환 심리 테스트.',
+        pillar1_cta: '실무 랩 보기',
+        pillar2_title: '브랜드 & 이벤트 운영',
+        pillar2_desc: '1년간의 소셜 채널 운영, 3개월 패션 마케팅 인턴십, 오프라인 이벤트 커뮤니티 활성화.',
+        pillar2_cta: '운영 사례 보기',
+        pillar3_title: '마테크 & AI 워크플로우',
+        pillar3_desc: '생성형 AI 패션 영상 파이프라인, AR 리테일 기획 및 실전 Meta Ads 캠페인 집행.',
+        pillar3_cta: 'AI 파이프라인 보기',
+        pillar4_title: '데이터 분석 & 전략',
+        pillar4_desc: 'R 예측 모델링, Excel Solver 최적화, Power BI 대시보드, 윤리적 AI·GDPR 거버넌스.',
+        pillar4_cta: '케이스 스터디 보기',
+
+        about_eyebrow: '가치 창출 방식',
+        about_heading: '현대 마테크 팀에 최적화된 하이브리드 마케터',
+        about_p1: 'RMIT University Vietnam에서 <strong class="text-gray-900">비즈니스 &amp; 테크놀로지</strong>와 <strong class="text-gray-900">디지털 마케팅</strong>을 복수 전공하며 차별화된 실무 경쟁력을 갖추었습니다. 브랜드 관점에서 소비자 스토리텔링을 설계하는 동시에 데이터 분석, AI 파이프라인, 데이터 거버넌스 언어로 기술 팀과 원활히 협업합니다.',
+        about_p2: '전략 수립과 더불어 <strong class="text-gray-900">호치민 Vinalink Academy Facebook Ads 실전 과정</strong>을 수료하며 캠페인 구조 설계, 픽셀 이벤트 트래킹, 타겟 세분화 및 ROAS 중심 예산 운용 역량을 직접 체득했습니다.',
+        vinalink_eyebrow: '실전 페이드 미디어',
+        vinalink_desc: '마케팅 목표를 실제 Meta Ads Manager 세팅, 오디언스 테스트 구조 및 ROAS 기반 크리에이티브 진단으로 연결한 집중 실습 교육.',
+        phil_eyebrow: '핵심 업무 철학',
+        phil_heading: '함께 일해야 하는 이유',
+        phil_1_title: '전략적 기술 도입',
+        phil_1_desc: '무거운 소프트웨어를 처음부터 직접 개발하기보다 비즈니스 목표와 기술 팀을 잇는 가교(<span class="italic">역량 네트워크</span>) 역할을 수행하여 AI, AR, 데이터 분석이 실질적 ROI를 내는 지점에 정확히 배치합니다.',
+        phil_2_title: '허수 지표보다 전환 중심 사고',
+        phil_2_desc: '구매 의도와 단위 경제성(Unit Economics)이 뒷받침되지 않는 도달률은 의미가 적습니다. 조회수는 높지만 전환이 저조한 포맷은 즉시 원인을 진단하고 방향을 전환합니다.',
+        phil_3_title: '지속 가능한 고성과 체계',
+        phil_3_desc: '체계적인 캠페인 워크플로우와 현실적인 스프린트 관리, 인지적 균형을 통해 번아웃을 방지하고 빠르게 변화하는 에이전시 및 인하우스 환경에서도 일관된 실행 품질을 유지합니다.',
+
+        exp_eyebrow: '실전 마케팅 랩',
+        exp_heading: '크리에이터 채널, 이벤트 및 브랜드 전반의 검증된 실행력',
+        exp_sub: '아래의 모든 프로젝트는 실제 시장에서의 실행 결과를 바탕으로 직면한 과제, 실행 전략, 그리고 도출한 비즈니스 인사이트로 정리되어 있습니다.',
+        lbl_challenge: '과제',
+        lbl_action: '실행',
+        lbl_insight: '비즈니스 인사이트',
+
+        exp1_cat: '크리에이터 성장 & 어필리에이트',
+        exp1_meta: '@ive._70 · 팔로워 40.2K · 좋아요 396.4K',
+        exp1_title: 'TikTok 크리에이터 & 어필리에이트 랩',
+        exp1_challenge: '오가닉 커뮤니티를 제로 베이스에서 구축하고, 애니메이션 스토리텔링이 뷰티 어필리에이트 매출로 직결되는지 검증하는 것이 과제였습니다.',
+        exp1_action: '자체 마스코트 스토리텔링, 인터랙티브 Q&amp;A 포맷, 체계적인 어필리에이트 링크 테스트를 통해 <strong class="text-gray-900">@ive._70</strong> 계정을 팔로워 40.2K, 좋아요 396.4K 규모로 성장시켰습니다.',
+        exp1_insight: '애니메이션 튜토리얼이 높은 도달률에도 불구하고 실물 시연과 신뢰 증거 부족으로 구매 전환율이 낮다는 원인을 진단하고, 저마진 뷰티 어필리에이트 테스트를 조기에 종료했습니다.',
+
+        exp2_cat: '이벤트 & 커뮤니티 마케팅',
+        exp2_meta: '공식 수료 팀 · 2024년 11월 2–3일',
+        exp2_title: 'Hobby Horizon - Escape Velocity',
+        exp2_challenge: '촉박한 사전 일정과 제한된 이벤트 마케팅 예산 속에서 참여 의도가 높은 코스플레이어 및 서브컬처 오디언스를 모객해야 했습니다.',
+        exp2_action: '해외 니치 KOL 섭외, 홍보 에셋 제작, Facebook 그룹 시딩, 실시간 Messenger 커뮤니티 퍼널 운영 및 행사 사후 사진 촬영을 수행했습니다.',
+        exp2_insight: '서브컬처 커뮤니티는 광범위한 일반 광고보다 동료 중심의 Facebook 그룹 시딩과 직접적인 Messenger 접점을 통해 훨씬 높은 전환율을 보입니다.',
+
+        exp3_cat: '인하우스 & 에이전시 운영',
+        exp3_meta: '3개월 인턴 + 1년 소셜 운영',
+        exp3_title: '브랜드 소셜 운영 - Mazano & Spa Vạn An',
+        exp3_challenge: '시즌별 패션 리테일과 웰니스 서비스라는 상이한 두 산업군에서 일관된 브랜드 미학과 지역 고객 인게이지먼트를 동시에 유지해야 했습니다.',
+        exp3_action: '<strong class="text-gray-900">Mazano</strong> 패션 마케팅 인턴십(3개월)에서 룩북 비주얼 제작을 담당했으며, <strong class="text-gray-900">Spa Vạn An (호치민)</strong>의 Facebook 페이지 운영 및 인게이지먼트 캠페인을 1년간 전담했습니다.',
+        exp3_insight: '패션 소비자는 선망성을 자극하는 비주얼 일관성에 반응하는 반면, 로컬 서비스 브랜드는 꾸준한 정보성 콘텐츠와 신속한 메시지 응대를 통해 예약을 확보합니다.',
+
+        exp4_cat: '커뮤니티 & 공익 리더십',
+        exp4_meta: '1.6K 크리에이터 + 캠퍼스 & CSR',
+        exp4_title: '디지털 크리에이터, 캠퍼스 & 커뮤니티',
+        exp4_challenge: '니치 Facebook 크리에이터 채널의 도달률을 높이는 동시에 오프라인 동아리 리크루팅과 사회적 가치 활동 참여를 이끌어내야 했습니다.',
+        exp4_action: '팔로워 1.6K 규모의 <strong class="text-gray-900">Ruven Wood</strong> 크리에이터 페이지를 구축하고, <strong class="text-gray-900">RMIT Japanese Culture Club (JCC)</strong> 신입 회원 모집을 주도했으며, 고산지대 자선 프로젝트 <strong class="text-gray-900">Ấm Áp Bản Cao</strong>에 참여했습니다.',
+        exp4_insight: '공유된 문화적 정체성과 진정성 있는 사회적 목적은 유료 광고만으로는 얻기 힘든 강력한 자발적 입소문을 만들어냅니다.',
+
+        ai_eyebrow: '마테크 & 생성형 AI 랩',
+        ai_heading: '생성형 AI 어패럴 비디오 파이프라인',
+        ai_sub: '정적인 의류 제품 레퍼런스를 현지화된 라이프스타일 및 헤리티지 영상 크리에이티브로 변환하는 엔드투엔드 이커머스 테스트용 제작 파이프라인입니다.',
+        ai_roi_title: '상업적 ROI 및 AI 윤리',
+        ai_roi_desc: '스튜디오 촬영 비용을 절감하고 타겟층별 크리에이티브 A/B 테스트 속도를 가속화하는 동시에, 투명한 AI 고지와 엄격한 브랜드 안전성을 준수합니다.',
+        ai_step1_tag: '단계 01',
+        ai_step1_title: 'AI 페르소나 생성',
+        ai_step1_desc: '타겟 시장의 공감대를 높이고 일관된 조명 톤을 유지하도록 설계된 남녀 스튜디오 가상 모델 구현.',
+        ai_step2_tag: '단계 02',
+        ai_step2_title: '어필리에이트 제품 큐레이션',
+        ai_step2_desc: '가상 착장 합성 정확도를 높이기 위해 원단 질감과 실루엣 디테일이 선명한 고마진 의류 SKU 선별.',
+        ai_step3_tag: '단계 03',
+        ai_step3_title: '남성 어반 패션 영상 생성',
+        ai_step3_desc: '남성 스트리트 웨어를 도심 배경의 역동적인 모션 영상으로 합성하여 Reels 및 TikTok 숏폼 후킹 최적화.',
+        ai_step4_tag: '단계 03',
+        ai_step4_title: '여성 전통 의상 영상 생성',
+        ai_step4_desc: '베트남 전통 미학과 현대적 스타일링을 결합해 문화적 공감을 이끌어내는 여성 룩북 모션 영상 제작.',
+
+        cases_eyebrow: '전략 포트폴리오',
+        cases_heading: '주요 전략 케이스 스터디',
+        cases_sub: '각 프로젝트 카드를 클릭하여 비즈니스 배경, 활용 프레임워크, 전략적 산출물 및 핵심 인사이트를 확인하세요.',
+        filter_all: '전체 (9)',
+        filter_martech: '마테크 & AI',
+        filter_data: '데이터 & 거버넌스',
+        filter_media: '미디어 & IMC',
+        case_cta: '전략 브리프 상세 보기',
+
+        upskill_eyebrow: '지속적 역량 강화',
+        upskill_heading: '풀퍼널 어트리뷰션 및 전환 최적화 심화',
+        upskill_desc: '상단 퍼널의 크리에이티브 소셜 실행력을 실제 매출 성과와 직접 연결하기 위해 <strong class="text-emeraldDark">GA4 멀티터치 어트리뷰션, 테크니컬 SEO 및 전환율 최적화(CRO)</strong> 역량을 집중 심화하고 있습니다.',
+        upskill_badge: '현재 집중 실습 중',
+
+        comp_eyebrow: '역량 아키텍처',
+        comp_heading: '핵심 직무 역량 매트릭스',
+        comp_sub: '검증된 실무 성과, 사고방식의 전환, 그리고 향후 성장 목표를 바탕으로 정립한 6가지 교차 기능 역량입니다.',
+        lbl_proof: '검증 근거',
+        lbl_mindset: '마인드셋 전환',
+        lbl_next: '다음 집중 목표',
+
+        comp1_title: '디지털 & AI 활용 역량',
+        comp1_proof: '3단계 생성형 AI 의류 영상 파이프라인 구축 및 Gentle Monster·Spring Health용 AR/AI 리테일 로드맵 설계.',
+        comp1_mindset: 'AI를 단순 프롬프트 도구로 보던 시각에서 벗어나 반복 가능하고 브랜드 안전한 크리에이티브 워크플로우 설계로 발전.',
+        comp1_next: 'Meta Ads 및 TikTok Shop 전반의 동적 크리에이티브 최적화(DCO) 자동화.',
+
+        comp2_title: '데이터 기반 마케팅 전문성',
+        comp2_proof: 'R 로지스틱 회귀 분석, Excel Solver 최적화, Power BI 대시보드 구축 및 Vinalink Meta Ads 퍼널 진단 수행.',
+        comp2_mindset: '감에 의존한 콘텐츠 기획을 가설 검증과 정량적 세분화 기반의 의사결정으로 전환.',
+        comp2_next: 'GA4 이벤트 기반 어트리뷰션 모델링, 테크니컬 SEO 감사 및 CRO 실험.',
+
+        comp3_title: '비즈니스 상업적 사고',
+        comp3_proof: '@ive._70 채널의 단위 경제성을 감사하여 40.2K+ 팔로워 도달에도 전환율이 낮은 뷰티 어필리에이트 링크를 과감히 정리.',
+        comp3_mindset: '표면적인 인게이지먼트 허수 지표와 실제 구매 의도 및 마진 타당성을 명확히 구분하는 안목 확립.',
+        comp3_next: '옴니채널 D2C 브랜드를 위한 고객 생애 가치(LTV) 대 고객 획득 비용(CAC) 모델링.',
+
+        comp4_title: '프라이버시 우선 마인드셋',
+        comp4_proof: 'SmartFleet & HealthTech의 국경 간 GDPR·AI 책임 자문 수행 및 Spring Health 임상 AI 프라이버시 안전장치 평가.',
+        comp4_mindset: '데이터 동의, 알고리즘 공정성, AI 투명성을 단순 법적 의무가 아닌 브랜드 신뢰 자산으로 인식.',
+        comp4_next: '쿠키리스(Cookieless) 디지털 광고 시대를 대비한 퍼스트파티 데이터 CRM 전략.',
+
+        comp5_title: '교차 기능 협업 운영',
+        comp5_proof: 'Hobby Horizon KOL·이벤트 운영, Mazano 패션 팀, RMIT JCC 리크루팅 및 이문화 협업 프레임워크 조율.',
+        comp5_mindset: '크리에이티브 디자이너, 데이터 분석가, 외부 파트너를 공통 KPI 아래 하나로 연결하는 코디네이터로 성장.',
+        comp5_next: '글로벌 APAC 브랜드 및 마테크 팀 내 애자일 스프린트 리딩.',
+
+        comp6_title: '지속적 적응 학습 역량',
+        comp6_proof: 'Vinalink Academy Meta Ads 실전 과정 자비 이수 및 R, Power BI, 최신 AI 툴의 신속한 실무 내재화.',
+        comp6_mindset: '번아웃 없이 플랫폼 알고리즘 변화를 검증된 실전 플레이북으로 전환하는 지속 가능한 학습 루프 구축.',
+        comp6_next: 'SQL 데이터 쿼리 역량 확장 및 마케팅 자동화 워크플로우(HubSpot / Braze) 구축.',
+
+        cta_eyebrow: '즉시 기여 준비 완료',
+        cta_heading: '<span class="text-mintFresh italic font-medium">크리에이티브와 기술</span>을 모두 이해하는 마케터를 찾고 계신가요?',
+        cta_sub: '호치민 및 하노이 지역의 디지털 마케팅, 퍼포먼스 소셜, 마테크 스페셜리스트 포지션에 지원 가능합니다. 체계적인 실행력과 데이터 분석 역량으로 귀사의 팀에 기여하겠습니다.',
+        cta_linkedin: 'LinkedIn으로 연결하기',
+        footer_copy: '&copy; 2026 Nguyễn Khánh Linh. 디지털 마케팅 &amp; 마테크 스페셜리스트.',
+        footer_ai: '<strong class="text-mintFresh font-semibold">AI 활용 고지:</strong> 본 웹사이트의 레이아웃, 코드 생성 및 문구 다듬기 과정에 AI 도구가 활용되었습니다. 모든 프로젝트, 시각 자료 및 성찰 내용은 지원자가 직접 검증하고 작성했습니다.',
+
+        modal_lbl_context: '배경 (Context)',
+        modal_lbl_tools: '도구 및 프레임워크',
+        modal_lbl_output: '전략적 산출물',
+        modal_lbl_takeaway: '핵심 인사이트',
+        modal_prev: '이전 사례',
+        modal_next: '다음 사례'
+      },
+
+      zh: {
+        doc_title: 'Nguyễn Khánh Linh — 数字营销与营销技术（MarTech）专员',
+        top_location: '越南河内市',
+        top_linkedin: 'LinkedIn 主页',
+        top_status: '开放数字营销与 MarTech 岗位机会',
+        brand_subtitle: '数字营销与 MarTech 专员',
+        nav_about: '个人简介',
+        nav_experience: '实战经验',
+        nav_ailab: 'AI 实验室',
+        nav_cases: '策略案例',
+        nav_competencies: '核心能力',
+        nav_contact: '联系方式',
+        nav_cta: '取得联系',
+        mob_about: '个人简介与工作理念',
+        mob_experience: '实战营销实验室',
+        mob_ailab: '生成式 AI 视频流',
+        mob_cases: '精选策略案例',
+        mob_competencies: '核心专业胜任力',
+        mob_lang_label: '选择语言',
+
+        hero_eyebrow: '商业与科技 × 数字营销',
+        hero_headline: '以创意叙事连接 <span class="text-mintFresh italic font-medium">AI 与数据驱动</span> 的商业增长',
+        hero_desc: '立足胡志明市与河内的商业与科技及数字营销方向应届专员，兼具商业严谨性与一线实战能力：独立孵化 <strong class="text-white font-semibold">40.2K 粉丝 TikTok 频道</strong>、操盘多品牌社媒运营，并将 <strong class="text-white font-semibold">R 语言数据分析与生成式 AI</strong> 转化为可量化的营销成果。',
+        hero_pillars: '创意执行力 \u00A0·\u00A0 技术敏锐度 \u00A0·\u00A0 商业严谨性',
+        hero_btn_cases: '浏览策略案例',
+        hero_btn_contact: '联系我',
+
+        pillar1_title: '增长与创作者实验室',
+        pillar1_desc: '自然流量撬动 TikTok 受众增长（40.2K+），并在短视频内容中验证转化心理学。',
+        pillar1_cta: '探索实战成果',
+        pillar2_title: '品牌与活动运营',
+        pillar2_desc: '1 年品牌社媒运营、3 个月时尚营销实习及大型线下漫展社群激活实战。',
+        pillar2_cta: '查看运营案例',
+        pillar3_title: 'MarTech 与 AI 工作流',
+        pillar3_desc: '生成式 AI 服饰视频工作流、AR 零售体验构想及 Meta Ads 实战投放。',
+        pillar3_cta: '查看 AI 工作流',
+        pillar4_title: '数据分析与战略',
+        pillar4_desc: 'R 语言预测建模、Excel Solver 线性优化、Power BI 商业看板与 AI/GDPR 合规治理。',
+        pillar4_cta: '浏览策略案例',
+
+        about_eyebrow: '价值交付方式',
+        about_heading: '面向现代 MarTech 团队的复合型营销人才',
+        about_p1: '在 RMIT University Vietnam 完成 <strong class="text-gray-900">商业与科技</strong> 及 <strong class="text-gray-900">数字营销</strong> 双重方向训练，赋予了我独特的协同优势：既能从品牌视角洞察消费者叙事，又能以数据分析、AI 管线与数据治理的专业语言与技术团队高效协作。',
+        about_p2: '在策略框架之外，我自费完成了 <strong class="text-gray-900">胡志明市 Vinalink Academy Facebook Ads 实战特训</strong>，系统掌握了广告账户架构、像素事件追踪、受众分层测试以及以 ROAS 为导向的预算纪律。',
+        vinalink_eyebrow: '付费媒体实战',
+        vinalink_desc: '高强度 Facebook Ads 实操工作坊，将商业目标转化为真实的 Meta Ads Manager 投放架构、受众测试树与基于 ROAS 的素材诊断。',
+        phil_eyebrow: '核心工作理念',
+        phil_heading: '为什么与我合作',
+        phil_1_title: '战略性技术落地',
+        phil_1_desc: '我不从零编写繁重软件，而是作为商业目标与技术团队之间的桥梁（<span class="italic">能力网络</span>），将 AI、AR 与数据分析精准部署在能够创造可衡量 ROI 的业务环节。',
+        phil_2_title: '转化优先于虚荣指标',
+        phil_2_desc: '缺乏购买意图与单位经济效益纪律的曝光量意义有限。当某个内容形式播放量高却转化低迷时，我会迅速定位根因并果断调优或止损。',
+        phil_3_title: '可持续的高效交付',
+        phil_3_desc: '结构化的项目工作流、务实的迭代节奏与认知平衡能有效避免创意倦怠，确保在快节奏的代理商与品牌方环境中持续稳定交付高品质成果。',
+
+        exp_eyebrow: '实战营销实验室',
+        exp_heading: '跨创作者频道、大型活动与品牌矩阵的实战验证',
+        exp_sub: '以下每一项经历均源自真实市场一线实战，围绕“商业挑战—行动执行—商业洞察”进行结构化复盘。',
+        lbl_challenge: '商业挑战',
+        lbl_action: '核心行动',
+        lbl_insight: '商业洞察',
+
+        exp1_cat: '频道增长与联盟营销',
+        exp1_meta: '@ive._70 · 40.2K 粉丝 · 396.4K 点赞',
+        exp1_title: 'TikTok 创作者与联盟带货实验室',
+        exp1_challenge: '从零孵化自然流量受众社区，并验证动画叙事内容能否直接转化为美妆联盟分销收益。',
+        exp1_action: '通过原创 IP 形象故事、高频互动问答及结构化联盟挂链测试，将 <strong class="text-gray-900">@ive._70</strong> 账号拓展至 40.2K 粉丝与 396.4K 点赞。',
+        exp1_insight: '精准诊断出动画教程虽有高触达但购买意愿偏低的原因（缺乏真实产品试用展示与信任背书），并果断提前退出低毛利美妆联盟测试。',
+
+        exp2_cat: '活动与社群营销',
+        exp2_meta: '官方认证营销团队 · 2024年11月2–3日',
+        exp2_title: 'Hobby Horizon - Escape Velocity',
+        exp2_challenge: '在精简的活动预算与紧迫的筹备周期内，高效触达并转化高意向 Cosplayer 与二次元流行文化受众。',
+        exp2_action: '定向挖掘海外垂类 KOL、制作宣传物料、实施 Facebook 兴趣小组精准渗透、运营 Messenger 实时社群转化漏斗，并完成现场及活动后摄影纪录。',
+        exp2_insight: '亚文化圈层受众对基于兴趣小组的同好渗透以及 Messenger 一对一实时互动的转化响应，显著高于泛投广告。',
+
+        exp3_cat: '品牌方与代理商运营',
+        exp3_meta: '3个月实习 + 1年社媒代运营',
+        exp3_title: '品牌社媒运营 - Mazano & Spa Vạn An',
+        exp3_challenge: '在季节性时尚零售与本地生活康养服务两个截然不同的行业中，保持品牌视觉一致性与本地客户粘性。',
+        exp3_action: '完成为期 3 个月的 <strong class="text-gray-900">Mazano</strong> 时尚营销实习并主导 Lookbook 视觉产出；同时负责胡志明市 <strong class="text-gray-900">Spa Vạn An</strong> 长达 1 年的 Facebook 主页运营与互动增长活动。',
+        exp3_insight: '时尚消费者更受高审美一致性的视觉叙事驱动，而本地服务型品牌则依靠持续的干货科普与高响应私信服务赢取到店预约。',
+
+        exp4_cat: '创作者、校园与公益领导力',
+        exp4_meta: '1.6K 创作者主页 + 社团与公益',
+        exp4_title: '数字创作者、校园招新与公益实践',
+        exp4_challenge: '拓展垂类 Facebook 创作者主页影响力的同时，在高校社群中推动线下招新与社会公益参与。',
+        exp4_action: '孵化 1.6K 粉丝的 <strong class="text-gray-900">Ruven Wood</strong> 创作者主页，主导 <strong class="text-gray-900">RMIT Japanese Culture Club (JCC)</strong> 社团招新推广，并参与 <strong class="text-gray-900">Ấm Áp Bản Cao</strong> 高地助学公益项目。',
+        exp4_insight: '共同的文化认同与真实的公益初心能够激发远超单纯付费流量的自然口碑传播。',
+
+        ai_eyebrow: 'MarTech 与生成式 AI 实验室',
+        ai_heading: '生成式 AI 服饰视频生产管线',
+        ai_sub: '一套端到端的创意生产工作流，将静态服饰单品参考高效转化为兼具都市质感与本土文化美学的情景短视频，专为电商快速测款打造。',
+        ai_roi_title: '商业回报与 AI 伦理',
+        ai_roi_desc: '大幅降低棚拍成本并加速多人群维度素材 A/B 测试周期，同时坚持透明的 AI 内容标识与严格的品牌安全规范。',
+        ai_step1_tag: '步骤 01',
+        ai_step1_title: 'AI 虚拟模特生成',
+        ai_step1_desc: '生成光影统一、符合目标市场审美的男女棚拍级虚拟模特形象，保障多镜头一致性。',
+        ai_step2_tag: '步骤 02',
+        ai_step2_title: '联盟带货服饰选品',
+        ai_step2_desc: '筛选高毛利服饰 SKU，提取清晰的面料肌理与版型轮廓参考，确保虚拟试穿还原度。',
+        ai_step3_tag: '步骤 03',
+        ai_step3_title: '生成男性都市服饰视频',
+        ai_step3_desc: '将男装造型置于现代街头动态场景中，精准契合 Reels 与 TikTok 前 3 秒吸睛节奏。',
+        ai_step4_tag: '步骤 03',
+        ai_step4_title: '生成女性传统服饰视频',
+        ai_step4_desc: '打造融合越南传统服饰美学与现代剪裁的女装动态 Lookbook 视频，强化本土文化共鸣。',
+
+        cases_eyebrow: '策略作品集',
+        cases_heading: '精选策略研究案例',
+        cases_sub: '点击任意项目卡片，即可查阅完整的商业背景、分析框架、策略产出与核心商业启示。',
+        filter_all: '全部 (9)',
+        filter_martech: 'MarTech 与 AI',
+        filter_data: '数据与合规治理',
+        filter_media: '媒介与整合传播',
+        case_cta: '查看策略简报',
+
+        upskill_eyebrow: '持续技能进阶',
+        upskill_heading: '深化全链路归因与转化率优化',
+        upskill_desc: '正在系统精进 <strong class="text-emeraldDark">GA4 多触点归因分析、技术型 SEO 以及转化率优化（CRO）</strong> 技术能力，将前端社媒创意执行直接锚定后端营收增长。',
+        upskill_badge: '持续实战精进中',
+
+        comp_eyebrow: '能力架构矩阵',
+        comp_heading: '核心专业胜任力',
+        comp_sub: '六大跨职能专业能力，均以真实商业佐证、思维跃迁与下一阶段成长聚焦为支撑。',
+        lbl_proof: '实战佐证',
+        lbl_mindset: '思维跃迁',
+        lbl_next: '下一聚焦',
+
+        comp1_title: '数字化与 AI 驾驭力',
+        comp1_proof: '搭建 3 步生成式 AI 服饰视频管线，并为 Gentle Monster 与 Spring Health 设计 AR/AI 零售创新路线图。',
+        comp1_mindset: '从将 AI 视为零散的提示词玩具，进化为构建可复用、符合品牌安全标准的工作流架构。',
+        comp1_next: '推进 Meta Ads 与 TikTok Shop 的动态创意优化（DCO）自动化。',
+
+        comp2_title: '数据驱动营销专长',
+        comp2_proof: '独立完成 R 语言逻辑回归、Excel Solver 优化、Power BI 看板搭建及 Vinalink Meta Ads 漏斗诊断。',
+        comp2_mindset: '摒弃凭直觉策划内容的习惯，全面转向基于假设检验与定量人群分层的科学决策。',
+        comp2_next: '深化 GA4 事件级归因建模、技术 SEO 审计与 CRO 对照实验。',
+
+        comp3_title: '商业敏锐度与严谨性',
+        comp3_proof: '对 @ive._700 频道开展单位经济效益审计，在拥有 40.2K+ 粉丝基础上果断停止低转化美妆带货测试。',
+        comp3_mindset: '学会精准剥离表面互动虚荣指标，直击真实购买意图与毛利可行性。',
+        comp3_next: '面向全渠道 D2C 品牌构建客户生命周期价值（LTV）与获客成本（CAC）动态模型。',
+
+        comp4_title: '隐私优先与伦理意识',
+        comp4_proof: '为 SmartFleet 与 HealthTech 撰写跨境 GDPR 与 AI 责任合规建议，并评估 Spring Health 临床 AI 隐私防线。',
+        comp4_mindset: '将数据授权、算法公平性与 AI 透明度视为品牌信任资产，而非事后的法务补救。',
+        comp4_next: '探索无 Cookie 时代下的第一方数据 CRM 精细化运营策略。',
+
+        comp5_title: '跨职能协同运营',
+        comp5_proof: '统筹 Hobby Horizon KOL 与现场运营、Mazano 时尚团队对接、RMIT JCC 招新及跨文化团队协作框架。',
+        comp5_mindset: '成长为能够围绕共同 KPI 串联创意设计师、数据分析师与外部合作方的核心枢纽。',
+        comp5_next: '在亚太区（APAC）品牌与 MarTech 团队中主导敏捷迭代冲刺（Agile Sprint）。',
+
+        comp6_title: '自适应持续学习力',
+        comp6_proof: '自费进修 Vinalink Academy Meta Ads 实战课程，并快速掌握 R、Power BI 及前沿 AI 工具栈。',
+        comp6_mindset: '建立可持续的认知迭代闭环，在不透支精力的前提下将平台新变化沉淀为可落地打法。',
+        comp6_next: '拓展 SQL 数据查询与营销自动化工作流（HubSpot / Braze）实战能力。',
+
+        cta_eyebrow: '随时准备创造价值',
+        cta_heading: '正在寻找兼具 <span class="text-mintFresh italic font-medium">创意表达与技术思维</span> 的营销人才？',
+        cta_sub: '现可胜任胡志明市及河内市的数字营销、效果社媒及 MarTech 专员岗位。欢迎联系交流，探讨我如何为您的团队带来结构化执行力与数据分析严谨性。',
+        cta_linkedin: '通过 LinkedIn 联系',
+        footer_copy: '&copy; 2026 Nguyễn Khánh Linh. 数字营销与 MarTech 专员。',
+        footer_ai: '<strong class="text-mintFresh font-semibold">AI 使用声明：</strong> 人工智能工具协助了本网站的页面布局、代码生成与文案润色。所有项目经历、视觉素材与个人复盘均由候选人本人核实并原创撰写。',
+
+        modal_lbl_context: '商业背景',
+        modal_lbl_tools: '工具与分析框架',
+        modal_lbl_output: '策略产出',
+        modal_lbl_takeaway: '核心启示',
+        modal_prev: '上一案例',
+        modal_next: '下一案例'
+      },
+
+      ja: {
+        doc_title: 'Nguyễn Khánh Linh — デジタルマーケティング＆MarTech スペシャリスト',
+        top_location: 'ベトナム・ハノイ市',
+        top_linkedin: 'LinkedIn プロフィール',
+        top_status: 'デジタルマーケティング・MarTech 職種にて採用応募中',
+        brand_subtitle: 'デジタルマーケティング & MarTech スペシャリスト',
+        nav_about: '自己紹介',
+        nav_experience: '実務経験',
+        nav_ailab: 'AI ラボ',
+        nav_cases: '戦略事例',
+        nav_competencies: 'コアスキル',
+        nav_contact: 'お問い合わせ',
+        nav_cta: '問い合わせる',
+        mob_about: '自己紹介・業務哲学',
+        mob_experience: '実践マーケティングラボ',
+        mob_ailab: '生成AIパイプライン',
+        mob_cases: '戦略ケーススタディ',
+        mob_competencies: 'コア・コンピテンシー',
+        mob_lang_label: '言語切替',
+
+        hero_eyebrow: 'ビジネス＆テクノロジー × デジタルマーケティング',
+        hero_headline: 'クリエイティブな物語と <span class="text-mintFresh italic font-medium">AI・データ駆動型</span> グロースの架け橋',
+        hero_desc: 'ホーチミン市およびハノイを拠点とするビジネス＆テクノロジー・デジタルマーケティング専攻のスペシャリストです。<strong class="text-white font-semibold">フォロワー40.2KのTikTokチャンネル</strong>育成、複数ブランドのSNS運用、<strong class="text-white font-semibold">Rによるデータ分析と生成AIワークフロー</strong>を掛け合わせ、測定可能な事業成果を創出します。',
+        hero_pillars: 'クリエイティブ実行力 \u00A0·\u00A0 テクノロジー活用力 \u00A0·\u00A0 ビジネスへの厳密性',
+        hero_btn_cases: '戦略事例を見る',
+        hero_btn_contact: '連絡する',
+
+        pillar1_title: 'グロース＆クリエイターラボ',
+        pillar1_desc: 'TikTokのオーガニック視聴者層（40.2K+）の拡大とショート動画における購買心理の検証。',
+        pillar1_cta: '実績を見る',
+        pillar2_title: 'ブランド＆イベント運営',
+        pillar2_desc: '1年間のSNS運用、3ヶ月間のファッションマーケティングインターン、リアルイベントのコミュニティ活性化。',
+        pillar2_cta: '運用事例を見る',
+        pillar3_title: 'MarTech＆AI ワークフロー',
+        pillar3_desc: '生成AIアパレル動画パイプラインの構築、ARリテール企画、実践的Meta広告の運用。',
+        pillar3_cta: 'AIパイプラインを見る',
+        pillar4_title: 'アナリティクス＆戦略',
+        pillar4_desc: 'Rによる予測モデリング、Excel Solver最適化、Power BIダッシュボード、倫理的AI・GDPRガバナンス。',
+        pillar4_cta: '事例一覧を見る',
+
+        about_eyebrow: '価値提供のアプローチ',
+        about_heading: '現代のMarTechチームに求められるハイブリッド型マーケター',
+        about_p1: 'RMIT University Vietnamにて<strong class="text-gray-900">ビジネス＆テクノロジー</strong>と<strong class="text-gray-900">デジタルマーケティング</strong>の双方を修めたことで、ブランド視点での消費者ストーリー設計と、データ分析・AIパイプライン・データガバナンスの専門言語を用いた技術チームとの協働を両立できます。',
+        about_p2: '戦略設計にとどまらず、<strong class="text-gray-900">ホーチミン市 Vinalink Academy のFacebook広告実践講座</strong>を修了し、キャンペーン設計、ピクセル計測、オーディエンス細分化、ROASに基づく予算管理を実践的に習得しました。',
+        vinalink_eyebrow: '実践ペイドメディア',
+        vinalink_desc: 'マーケティング目標をMeta広告マネージャの実装設定、ターゲット検証ツリー、ROAS重視のクリエイティブ診断へと落とし込む集中実践ワークショップ。',
+        phil_eyebrow: 'コア業務哲学',
+        phil_heading: '選ばれる3つの理由',
+        phil_1_title: '戦略的なテクノロジー実装',
+        phil_1_desc: 'ゼロから重いソフトウェアを開発するのではなく、ビジネス目標と技術チームをつなぐ架け橋（<span class="italic">能力のネットワーク</span>）として、測定可能なROIを生む箇所にAI・AR・分析を的確に配置します。',
+        phil_2_title: '虚栄指標よりコンバージョン重視',
+        phil_2_desc: '購買意欲とユニットエコノミクスの規律を伴わないリーチには限界があります。再生数は多くても購買につながらない施策は、即座に要因を特定し方向転換を行います。',
+        phil_3_title: '持続可能なハイパフォーマンス',
+        phil_3_desc: '構造化されたワークフロー、現実的なスプリント配分、そして認知的バランスによってクリエイティブの燃え尽きを防ぎ、変化の速いエージェンシーや事業会社環境でも安定した実行品質を保ちます。',
+
+        exp_eyebrow: '実践マーケティングラボ',
+        exp_heading: 'クリエイター・イベント・ブランド領域での確かな実行実績',
+        exp_sub: '以下の各取り組みは実際の市場で検証された実績であり、「課題・実行アクション・商業的インサイト」の枠組みで体系化しています。',
+        lbl_challenge: '課題',
+        lbl_action: '実行アクション',
+        lbl_insight: '商業的インサイト',
+
+        exp1_cat: 'チャンネル成長＆アフィリエイト',
+        exp1_meta: '@ive._70 · フォロワー40.2K · いいね396.4K',
+        exp1_title: 'TikTok クリエイター＆アフィリエイトラボ',
+        exp1_challenge: 'ゼロからオーガニックコミュニティを育成し、アニメーションによるストーリーテリングが美容アフィリエイト収益へ直接転換できるかを検証しました。',
+        exp1_action: 'オリジナルマスコットを用いた物語制作、双方向Q&amp;A企画、体系的なアフィリエイトリンク検証により、<strong class="text-gray-900">@ive._70</strong> をフォロワー40.2K・いいね396.4Kへと拡大しました。',
+        exp1_insight: 'アニメ解説動画は高いリーチを獲得する一方、実物デモや信頼証拠の欠如から購買意欲が伸び悩む要因を特定し、低マージンの美容アフィリエイト検証を早期に撤退判断しました。',
+
+        exp2_cat: 'イベント＆コミュニティマーケティング',
+        exp2_meta: '認定マーケティングチーム · 2024年11月2–3日',
+        exp2_title: 'Hobby Horizon - Escape Velocity',
+        exp2_challenge: '限られたイベント予算とタイトな事前スケジュールの中で、参加意欲の高いコスプレイヤーおよびポップカルチャー層を動員する必要がありました。',
+        exp2_action: '海外ニッチKOLの起用、プロモーション素材制作、Facebookグループへのシーディング、Messengerによるリアルタイム誘導ファネル運用、イベント後の記録撮影を担当しました。',
+        exp2_insight: 'サブカルチャー層は画一的な広域広告よりも、専門Facebookグループ内での仲間起点の拡散とMessengerでの直接接点によって圧倒的に高いコンバージョンを示します。',
+
+        exp3_cat: '事業会社＆エージェンシー運用',
+        exp3_meta: '3ヶ月インターン + 1年間SNS運用',
+        exp3_title: 'ブランドSNS運用 - Mazano & Spa Vạn An',
+        exp3_challenge: '季節性アパレル小売とウェルネスサービスという性質の異なる2業種において、一貫したブランド美学と地域顧客エンゲージメントの両立が求められました。',
+        exp3_action: '<strong class="text-gray-900">Mazano</strong> の3ヶ月間のファッションマーケティングインターンでルックブック用ビジュアルを制作し、並行してホーチミン市の <strong class="text-gray-900">Spa Vạn An</strong> のFacebookページを1年間運用してエンゲージメント施策を展開しました。',
+        exp3_insight: 'ファッション顧客は憧れを喚起する視覚的統一感に反応し、地域密着型サービスは継続的な有益情報の発信と丁寧な受信箱対応によって予約獲得へ結びつきます。',
+
+        exp4_cat: 'クリエイター・学内・社会貢献',
+        exp4_meta: '1.6Kクリエイター + 学内＆CSR',
+        exp4_title: 'デジタルクリエイター・キャンパス＆地域活動',
+        exp4_challenge: 'ニッチなFacebookクリエイターページのリーチ拡大と並行し、学内コミュニティでのオフライン会員募集や社会貢献活動の参加促進を図りました。',
+        exp4_action: 'フォロワー1.6K規模の <strong class="text-gray-900">Ruven Wood</strong> ページを構築し、<strong class="text-gray-900">RMIT Japanese Culture Club (JCC)</strong> の新メンバー募集を牽引、さらに山岳地帯支援チャリティ <strong class="text-gray-900">Ấm Áp Bản Cao</strong> に参画しました。',
+        exp4_insight: '共有された文化的アイデンティティと誠実な社会的意義は、ペイド広告単体を大きく上回る自然な口コミ拡散を生み出します。',
+
+        ai_eyebrow: 'MarTech＆生成AI ラボ',
+        ai_heading: '生成AI アパレル動画制作パイプライン',
+        ai_sub: '静的なアパレル商品画像から、都市型ライフスタイルおよびベトナムの伝統美を融合させたローカライズ動画を生成する、高速ECテスト向けのエンドツーエンド制作ワークフローです。',
+        ai_roi_title: '商業的ROIとAI倫理',
+        ai_roi_desc: 'スタジオ撮影コストを大幅に削減しターゲット層別のクリエイティブA/Bテストを加速させると同時に、透明性の高いAI利用開示と厳格なブランドセーフティを遵守します。',
+        ai_step1_tag: 'ステップ 01',
+        ai_step1_title: 'AI ペルソナ生成',
+        ai_step1_desc: 'ターゲット市場の親和性と均一なスタジオライティングの一貫性を備えた男女バーチャルモデルを生成。',
+        ai_step2_tag: 'ステップ 02',
+        ai_step2_title: 'アフィリエイト商品選定',
+        ai_step2_desc: '仮想着装の再現精度を高めるため、生地の質感やシルエットが鮮明な高収益アパレルSKUを厳選。',
+        ai_step3_tag: 'ステップ 03',
+        ai_step3_title: '男性向け都市型アパレル動画生成',
+        ai_step3_desc: 'メンズウェアを現代的な街並みのダイナミックな映像へと合成し、ReelsやTikTokの冒頭フックに最適化。',
+        ai_step4_tag: 'ステップ 03',
+        ai_step4_title: '女性向け伝統衣装動画生成',
+        ai_step4_desc: 'ベトナムの伝統的美学と現代的スタイリングを調和させた、文化的共感性の高いウィメンズ・ルックブック動画を生成。',
+
+        cases_eyebrow: '戦略ポートフォリオ',
+        cases_heading: '厳選 戦略ケーススタディ',
+        cases_sub: '各カードをクリックすると、ビジネスの背景、活用フレームワーク、戦略的アウトプット、および重要な学びを確認できます。',
+        filter_all: 'すべて (9)',
+        filter_martech: 'MarTech & AI',
+        filter_data: 'データ＆ガバナンス',
+        filter_media: 'メディア＆IMC',
+        case_cta: '戦略ブリーフを見る',
+
+        upskill_eyebrow: '継続的スキル強化',
+        upskill_heading: 'フルファネル・アトリビューションとCROの深化',
+        upskill_desc: '上流ファネルのクリエイティブなSNS施策を直接売上成果へと結びつけるため、<strong class="text-emeraldDark">GA4マルチタッチアトリビューション、テクニカルSEO、コンバージョン率最適化（CRO）</strong>の技術的習熟を積極的に進めています。',
+        upskill_badge: '現在重点実践中',
+
+        comp_eyebrow: 'コンピテンシー体系',
+        comp_heading: 'コア・プロフェッショナル・コンピテンシー',
+        comp_sub: '検証された実務実績、マインドセットの進化、および今後の成長重点領域に基づく6つの横断的能力です。',
+        lbl_proof: '実証実績',
+        lbl_mindset: '思考の転換',
+        lbl_next: '次の注力領域',
+
+        comp1_title: 'デジタル＆AI活用力',
+        comp1_proof: '3段階の生成AIアパレル動画パイプラインを構築し、Gentle MonsterおよびSpring Health向けのAR/AI戦略ロードマップを策定。',
+        comp1_mindset: 'AIを単発のプロンプトツールとして捉える段階から、再現可能かつブランド安全な制作ワークフロー設計へと進化。',
+        comp1_next: 'Meta広告およびTikTok Shopにおける動的クリエイティブ最適化（DCO）の自動化。',
+
+        comp2_title: 'データ駆動型マーケティング',
+        comp2_proof: 'Rによるロジスティック回帰分析、Excel Solver最適化、Power BI構築、VinalinkでのMeta広告ファネル診断を実施。',
+        comp2_mindset: '直感頼みのコンテンツ企画から脱却し、仮説検証と定量的セグメンテーションに基づく意思決定へ移行。',
+        comp2_next: 'GA4イベントベースのアトリビューションモデリング、テクニカルSEO監査、CRO実験。',
+
+        comp3_title: '商業的・経済的思考力',
+        comp3_proof: '@ive._70のユニットエコノミクスを検証し、40.2K+フォロワーのリーチがありながら転換率の低い美容アフィリエイトを早期撤退。',
+        comp3_mindset: '表面的なエンゲージメント指標と、実際の購買意欲および粗利採算性を明確に切り分ける視座を確立。',
+        comp3_next: 'オムニチャネルD2Cブランド向けの顧客生涯価値（LTV）対顧客獲得コスト（CAC）モデリング。',
+
+        comp4_title: 'プライバシー重視の姿勢',
+        comp4_proof: 'SmartFleet・HealthTechの越境GDPRおよびAI責任アドバイザリーを執筆し、Spring Healthの臨床AI安全性基準を評価。',
+        comp4_mindset: 'データ同意、アルゴリズムの公平性、AI透明性を法的後処理ではなくブランドの信頼資産として位置づけ。',
+        comp4_next: 'クッキーレス時代のデジタル広告に向けたファーストパーティデータCRM戦略。',
+
+        comp5_title: '部門横断コラボレーション',
+        comp5_proof: 'Hobby HorizonのKOL・イベント運営、Mazanoファッションチーム、RMIT JCC採用広報、異文化協働フレームワークを調整。',
+        comp5_mindset: 'クリエイティブ制作者、データ分析官、外部パートナーを共通KPIのもとで束ねるハブ人材へと成長。',
+        comp5_next: 'APAC地域のブランドおよびMarTechチームにおけるアジャイルスプリント推進。',
+
+        comp6_title: '適応型・継続的学習力',
+        comp6_proof: 'Vinalink AcademyのMeta広告実践講座を自己投資で受講し、R・Power BI・最新AIツールを短期間で実務習得。',
+        comp6_mindset: '燃え尽きを防ぎながら、プラットフォームの変化を即座に実践プレイブックへ変換する持続可能な学習ループを構築。',
+        comp6_next: 'SQLによるデータ抽出スキルおよびマーケティングオートメーション（HubSpot / Braze）の拡張。',
+
+        cta_eyebrow: '即戦力としての貢献',
+        cta_heading: '<span class="text-mintFresh italic font-medium">クリエイティブとテクノロジー</span>の双方を語るマーケターをお探しですか？',
+        cta_sub: 'ホーチミン市およびハノイでのデジタルマーケティング、パフォーマンスSNS、MarTechスペシャリスト職に応募可能です。構造化された実行力とデータ分析の厳密さで貴社チームに貢献します。',
+        cta_linkedin: 'LinkedIn でつながる',
+        footer_copy: '&copy; 2026 Nguyễn Khánh Linh. デジタルマーケティング &amp; MarTech スペシャリスト。',
+        footer_ai: '<strong class="text-mintFresh font-semibold">AI利用に関する注記：</strong> 本サイトのレイアウト構成、コード生成および文章の洗練にAIツールを活用しました。すべてのプロジェクト実績、ビジュアルおよび考察は候補者本人が検証・執筆したものです。',
+
+        modal_lbl_context: '背景（コンテキスト）',
+        modal_lbl_tools: '使用ツール・フレームワーク',
+        modal_lbl_output: '戦略的アウトプット',
+        modal_lbl_takeaway: '重要な学び',
+        modal_prev: '前の事例',
+        modal_next: '次の事例'
+      }
+    };
+
+    // =========================================================================
+    // 2. COMPLETE 5-LANGUAGE CASE STUDIES DATA (ALL 9 PROJECTS × 5 LANGUAGES)
+    // =========================================================================
+    const caseStudiesByLang = {
+      en: [
+        {
+          id: 1,
+          title: 'Gentle Monster — AR Try-On & AI Fit Recommender',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'Digital Business Design',
+          summary: 'Omnichannel AR eyewear try-on and facial-geometry AI fit recommender designed to reduce luxury e-commerce return rates.',
+          context: 'Luxury eyewear shoppers hesitate to purchase high-ticket frames online due to sizing uncertainty and difficulty matching avant-garde silhouettes to facial proportions.',
+          tools: 'Digital Business Model Canvas, Customer Journey Mapping, AR/AI Retail Architecture, Omnichannel UX Blueprinting',
+          output: 'Designed a seamless mobile AR virtual try-on coupled with an AI facial-geometry recommender that bridges flagship retail immersion with digital conversion.',
+          takeaway: 'Immersive MarTech succeeds when it removes concrete purchase friction—fit anxiety—rather than serving solely as a novelty gimmick.',
+          recognition: 'Recognition: Top-tier Distinction Evaluation (84%)'
+        },
+        {
+          id: 2,
+          title: 'Boss Cafe & MSD Vietnam — Social-Impact Campaign Audit & Poster Design',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'Media & IMC',
+          domain: 'Asia Media Strategy',
+          summary: 'Cross-market media audit and visual communication asset bridging commercial beverage positioning with purpose-driven advocacy.',
+          context: 'Evaluated how Vietnam-based consumer and NGO brands balance emotional resonance, cultural sensitivity, and clarity of call-to-action across public media.',
+          tools: 'Semiotics & Visual Rhetoric, Asia Media Framing Analysis, Poster Art Direction, Audience Persona Alignment',
+          output: 'Delivered a comparative campaign audit of Boss Cafe and MSD Vietnam alongside an original social-impact poster engineered for high-scroll clarity.',
+          takeaway: 'Purpose-led campaigns require tight message hierarchy; visual empathy must pair directly with a concrete behavioral takeaway.',
+          recognition: ''
+        },
+        {
+          id: 3,
+          title: 'Spring Health — AI Companion & Mood Tracker Strategy',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'Enterprise AI Strategy',
+          summary: 'Human-in-the-loop AI mental wellness triage and longitudinal mood tracking strategy built for clinical safety and user retention.',
+          context: 'Digital mental health platforms face high engagement drop-off between therapy sessions alongside stringent clinical safety and privacy expectations.',
+          tools: 'Enterprise AI Governance Matrix, Conversational UX Design, Risk & Bias Mitigation, Retention Funnel Strategy',
+          output: 'Architected an AI Companion & Mood Tracker roadmap pairing proactive check-ins with strict escalation guardrails to licensed clinicians.',
+          takeaway: 'In sensitive domains, transparent boundaries and human escalation loops build the user trust required for sustained engagement.',
+          recognition: ''
+        },
+        {
+          id: 4,
+          title: 'IntelliAuto — Workforce Attrition Prediction & Retention Optimization',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'Data & Governance',
+          domain: 'Predictive People Analytics',
+          summary: 'Statistical attrition modeling in R and budget-constrained retention allocation using Excel Solver.',
+          context: 'Rising turnover across specialized automotive engineering teams threatened project continuity and inflated recruitment overhead.',
+          tools: 'R Programming (ggplot2, Logistic Regression), Excel Solver Linear Optimization, Feature Importance Modeling',
+          output: 'Identified top statistically significant attrition drivers via R logistic regression and built an Excel Solver model to allocate retention bonuses for maximum headcount stability.',
+          takeaway: 'Pairing predictive statistics with optimization math converts raw HR datasets into defensible, ROI-positive executive decisions.',
+          recognition: 'Recognition: Top-tier Distinction Evaluation (83%)'
+        },
+        {
+          id: 5,
+          title: 'SmartFleet & HealthTech — Cross-Border GDPR & AI Liability Advisory',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'Data & Governance',
+          domain: 'Legal Tech & Privacy Advisory',
+          summary: 'Regulatory readiness blueprint addressing cross-border telemetry data transfers, GDPR compliance, and algorithmic liability.',
+          context: 'Connected mobility and health-tech platforms operating across borders face severe legal exposure around automated decision-making and biometric/location tracking.',
+          tools: 'GDPR Articles & Cross-Border Transfer Assessment, EU AI Act Risk Tiering, Data Minimization Audits',
+          output: 'Authored a practical compliance advisory outlining consent architecture, vendor liability clauses, and privacy-by-design data flows.',
+          takeaway: 'Privacy-first architecture future-proofs marketing and product pipelines against regulatory shocks and builds enterprise buyer confidence.',
+          recognition: ''
+        },
+        {
+          id: 6,
+          title: 'VietConnect Ltd. — Multi-Hub HR Analytics Dashboard',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'Data & Governance',
+          domain: 'Business Intelligence',
+          summary: 'Interactive Power BI and Excel executive dashboard consolidating workforce KPIs across regional operating hubs.',
+          context: 'Leadership lacked unified visibility into regional headcount trends, overtime costs, and departmental performance across distributed offices.',
+          tools: 'Power BI, Power Query ETL, Excel Pivot Modeling, Executive KPI Storytelling',
+          output: 'Built an automated multi-hub dashboard enabling leadership to filter absenteeism, tenure, and compensation ratios in real time.',
+          takeaway: 'Clean data modeling and intuitive visual hierarchy matter more than chart complexity when driving stakeholder adoption.',
+          recognition: ''
+        },
+        {
+          id: 7,
+          title: 'Chupa Chups & Ouji Vietnam — Omnichannel Mobile & IMC Campaigns',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'Media & IMC',
+          domain: 'Brand & Mobile Strategy',
+          summary: 'Integrated marketing and mobile-first activation playbooks tailored to Gen Z confectionery buyers and niche subculture fashion.',
+          context: 'Both mass youth FMCG (Chupa Chups) and niche fashion (Ouji Vietnam) require cohesive cross-channel touchpoints to turn social awareness into purchase action.',
+          tools: 'IMC Channel Matrix, Mobile-First Activation Strategy, Gen Z Consumer Insights, Brand Positioning',
+          output: 'Developed full-funnel mobile and omnichannel campaign roadmaps unifying experiential hooks, social creators, and retail conversion triggers.',
+          takeaway: 'Consistent brand voice across mobile and offline touchpoints multiplies recall without fragmenting lean media budgets.',
+          recognition: ''
+        },
+        {
+          id: 8,
+          title: 'LEGO Ideas — Gamified Crowdsourcing & AR Innovation Roadmap',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'Open Innovation Strategy',
+          summary: 'Platform innovation strategy enhancing community co-creation through gamified voting loops and interactive AR build previews.',
+          context: 'Maintained creator motivation and high submission quality on LEGO Ideas’ open innovation platform amid growing global creator volume.',
+          tools: 'Open Innovation Frameworks, Gamification Mechanics, AR Product Visualization, Community Flywheel Design',
+          output: 'Proposed a tiered creator milestone system integrated with AR scale-preview tools to boost fan voting participation and conversion readiness.',
+          takeaway: 'Structured co-creation turns loyal customers into an organic R&D engine and pre-validated launch audience.',
+          recognition: ''
+        },
+        {
+          id: 9,
+          title: 'Intercultural Effectiveness Roadmap',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'Media & IMC',
+          domain: 'Global Team Leadership',
+          summary: 'Practical communication and stakeholder alignment playbook for cross-border APAC and international marketing teams.',
+          context: 'Regional campaigns often stall due to implicit cultural misunderstandings around feedback styles, hierarchy, and decision speed.',
+          tools: 'GLOBE Dimensions, Trompenaars Cultural Model, Erin Meyer’s Culture Map',
+          output: 'Synthesized cultural frameworks into an actionable team playbook guiding asynchronous collaboration, client pitching, and conflict resolution.',
+          takeaway: 'Cultural intelligence reduces execution friction and elevates strategic persuasion when working across multinational stakeholders.',
+          recognition: ''
+        }
+      ],
+
+      vi: [
+        {
+          id: 1,
+          title: 'Gentle Monster — Thử kính AR & Đề xuất Phom dáng bằng AI',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'Thiết kế Kinh doanh Số',
+          summary: 'Giải pháp thử kính AR đa kênh kết hợp AI đo tỷ lệ khuôn mặt nhằm giảm tỷ lệ hoàn trả trong thương mại điện tử xa xỉ.',
+          context: 'Khách hàng mua kính mắt cao cấp thường ngần ngại đặt hàng trực tuyến do không chắc chắn về kích thước và mức độ phù hợp với đường nét khuôn mặt.',
+          tools: 'Digital Business Model Canvas, Bản đồ Hành trình Khách hàng, Kiến trúc Bán lẻ AR/AI, Thiết kế UX Đa kênh',
+          output: 'Thiết kế trải nghiệm thử kính AR trên di động tích hợp AI phân tích hình học khuôn mặt, kết nối trải nghiệm cửa hàng flagship với chuyển đổi số.',
+          takeaway: 'MarTech nhập vai chỉ thực sự hiệu quả khi giải quyết trực diện rào cản mua hàng cụ thể—nỗi lo chọn sai kích cỡ—thay vì chỉ mang tính trình diễn.',
+          recognition: 'Ghi nhận: Đánh giá Xuất sắc (Distinction 84%)'
+        },
+        {
+          id: 2,
+          title: 'Boss Cafe & MSD Vietnam — Kiểm toán Chiến dịch Xã hội & Thiết kế Áp phích',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'Truyền thông & IMC',
+          domain: 'Chiến lược Truyền thông Châu Á',
+          summary: 'Báo cáo kiểm toán truyền thông đa thị trường và ấn phẩm thị giác kết nối định vị đồ uống thương mại với thông điệp tác động xã hội.',
+          context: 'Đánh giá cách các thương hiệu tiêu dùng và tổ chức phi chính phủ tại Việt Nam cân bằng giữa cảm xúc, sự nhạy cảm văn hóa và tính rõ ràng của lời kêu gọi hành động.',
+          tools: 'Ký hiệu học & Hùng biện Thị giác, Phân tích Khung truyền thông Châu Á, Chỉ đạo Nghệ thuật Poster, Định vị Nhân khẩu học',
+          output: 'Hoàn thiện báo cáo so sánh chiến dịch của Boss Cafe và MSD Vietnam cùng thiết kế áp phích tác động xã hội tối ưu khả năng thu hút khi lướt xem.',
+          takeaway: 'Các chiến dịch vì cộng đồng cần phân cấp thông điệp chặt chẽ; sự đồng cảm thị giác phải đi liền với hành động cụ thể.',
+          recognition: ''
+        },
+        {
+          id: 3,
+          title: 'Spring Health — Chiến lược Trợ lý AI & Theo dõi Tâm trạng',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'Chiến lược AI Doanh nghiệp',
+          summary: 'Chiến lược phân loại hỗ trợ sức khỏe tinh thần bằng AI có chuyên gia giám sát và theo dõi tâm trạng dài hạn đảm bảo an toàn lâm sàng.',
+          context: 'Các nền tảng chăm sóc sức khỏe tinh thần số thường đối mặt với tỷ lệ sụt giảm tương tác giữa các buổi trị liệu cùng yêu cầu khắt khe về bảo mật y tế.',
+          tools: 'Ma trận Quản trị AI Doanh nghiệp, Thiết kế UX Hội thoại, Giảm thiểu Rủi ro & Thiên lệch, Chiến lược Giữ chân Người dùng',
+          output: 'Xây dựng lộ trình AI Companion & Mood Tracker kết hợp hỏi thăm chủ động với hàng rào chuyển tuyến nghiêm ngặt tới chuyên gia lâm sàng.',
+          takeaway: 'Trong lĩnh vực nhạy cảm, ranh giới minh bạch và cơ chế chuyển tiếp tới con người là nền tảng tạo dựng niềm tin bền vững.',
+          recognition: ''
+        },
+        {
+          id: 4,
+          title: 'IntelliAuto — Dự báo Nghỉ việc & Tối ưu Hóa Giữ chân Nhân sự',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'Dữ liệu & Quản trị',
+          domain: 'Phân tích Nhân sự Dự báo',
+          summary: 'Mô hình hóa thống kê tỷ lệ nghỉ việc bằng ngôn ngữ R và phân bổ ngân sách giữ chân tối ưu bằng Excel Solver.',
+          context: 'Tỷ lệ nghỉ việc gia tăng ở đội ngũ kỹ sư ô tô chuyên môn cao đe dọa tiến độ dự án và làm đội chi phí tuyển dụng.',
+          tools: 'Lập trình R (ggplot2, Hồi quy Logistic), Tối ưu Tuyến tính Excel Solver, Mô hình hóa Mức độ Quan trọng Biến',
+          output: 'Xác định các yếu tố tác động nghỉ việc có ý nghĩa thống kê bằng hồi quy logistic trên R và lập mô hình Excel Solver phân bổ thưởng giữ chân tối đa hóa ổn định nhân sự.',
+          takeaway: 'Kết hợp thống kê dự báo với toán tối ưu biến dữ liệu thô thành quyết định điều hành có tính thuyết phục và ROI rõ rệt.',
+          recognition: 'Ghi nhận: Đánh giá Xuất sắc (Distinction 83%)'
+        },
+        {
+          id: 5,
+          title: 'SmartFleet & HealthTech — Tư vấn GDPR Xuyên biên giới & Trách nhiệm AI',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'Dữ liệu & Quản trị',
+          domain: 'Công nghệ Pháp lý & Quyền riêng tư',
+          summary: 'Bản thiết kế sẵn sàng tuân thủ pháp lý giải quyết luồng truyền dữ liệu định vị xuyên biên giới, GDPR và trách nhiệm thuật toán.',
+          context: 'Các nền tảng di chuyển thông minh và công nghệ y tế hoạt động đa quốc gia chịu rủi ro pháp lý lớn quanh quyết định tự động và dữ liệu sinh trắc học.',
+          tools: 'Đánh giá Điều khoản GDPR & Truyền dữ liệu Xuyên biên giới, Phân tầng Rủi ro Đạo luật AI EU, Kiểm toán Tối giản Dữ liệu',
+          output: 'Soạn thảo tư vấn tuân thủ thực tiễn nêu rõ kiến trúc đồng thuận người dùng, điều khoản trách nhiệm nhà cung cấp và luồng dữ liệu Privacy-by-Design.',
+          takeaway: 'Kiến trúc ưu tiên quyền riêng tư bảo vệ hệ thống marketing và sản phẩm trước biến động pháp lý đồng thời củng cố niềm tin doanh nghiệp.',
+          recognition: ''
+        },
+        {
+          id: 6,
+          title: 'VietConnect Ltd. — Bảng điều khiển Phân tích Nhân sự Đa chi nhánh',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'Dữ liệu & Quản trị',
+          domain: 'Trí tuệ Kinh doanh (BI)',
+          summary: 'Dashboard điều hành tương tác trên Power BI và Excel hợp nhất các chỉ số nhân sự trên nhiều trung tâm vận hành khu vực.',
+          context: 'Ban lãnh đạo thiếu góc nhìn thống nhất về xu hướng nhân sự, chi phí làm thêm giờ và hiệu suất phòng ban giữa các văn phòng phân tán.',
+          tools: 'Power BI, Power Query ETL, Mô hình hóa Excel Pivot, Kể chuyện KPI Điều hành',
+          output: 'Xây dựng dashboard tự động hóa đa điểm cho phép lãnh đạo lọc dữ liệu vắng mặt, thâm niên và tỷ lệ đãi ngộ theo thời gian thực.',
+          takeaway: 'Mô hình dữ liệu sạch và phân cấp trực quan dễ hiểu quan trọng hơn sự phức tạp của biểu đồ khi thúc đẩy người dùng ứng dụng.',
+          recognition: ''
+        },
+        {
+          id: 7,
+          title: 'Chupa Chups & Ouji Vietnam — Chiến dịch Di động Đa kênh & IMC',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'Truyền thông & IMC',
+          domain: 'Chiến lược Thương hiệu & Di động',
+          summary: 'Cẩm nang kích hoạt truyền thông tích hợp ưu tiên di động dành riêng cho tệp khách hàng Gen Z và thời trang tiểu văn hóa.',
+          context: 'Cả ngành hàng tiêu dùng nhanh đại chúng (Chupa Chups) và thời trang ngách (Ouji Vietnam) đều cần điểm chạm liên kênh mạch lạc để chuyển hóa nhận diện thành hành động mua.',
+          tools: 'Ma trận Kênh IMC, Chiến lược Kích hoạt Mobile-First, Thấu hiểu Gen Z, Định vị Thương hiệu',
+          output: 'Phát triển lộ trình chiến dịch đa kênh toàn phễu kết nối điểm chạm trải nghiệm, nhà sáng tạo nội dung và kích hoạt bán lẻ.',
+          takeaway: 'Giọng nói thương hiệu nhất quán giữa di động và điểm bán giúp nhân đôi độ ghi nhớ mà không làm phân mảnh ngân sách tinh gọn.',
+          recognition: ''
+        },
+        {
+          id: 8,
+          title: 'LEGO Ideas — Lộ trình Đổi mới Mở: Trò chơi hóa & AR',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'Chiến lược Đổi mới Mở',
+          summary: 'Chiến lược nâng cấp nền tảng đồng sáng tạo cộng đồng thông qua cơ chế bình chọn trò chơi hóa và xem trước mô hình AR.',
+          context: 'Duy trì động lực sáng tạo và chất lượng bản thiết kế trên nền tảng đổi mới mở của LEGO Ideas khi quy mô cộng đồng toàn cầu ngày càng lớn.',
+          tools: 'Khung Đổi mới Mở, Cơ chế Gamification, Trực quan hóa Sản phẩm AR, Thiết kế Bánh đà Cộng đồng',
+          output: 'Đề xuất hệ thống cột mốc phân bậc cho nhà sáng tạo kết hợp công cụ xem trước tỷ lệ bằng AR nhằm tăng lượng bình chọn và khả năng thương mại hóa.',
+          takeaway: 'Đồng sáng tạo có cấu trúc biến khách hàng trung thành thành động cơ R&D tự nhiên và tệp khách mua hàng đã được kiểm chứng trước khi ra mắt.',
+          recognition: ''
+        },
+        {
+          id: 9,
+          title: 'Lộ trình Hiệu quả Giao tiếp Đa văn hóa',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'Truyền thông & IMC',
+          domain: 'Lãnh đạo Đội ngũ Toàn cầu',
+          summary: 'Cẩm nang giao tiếp và đồng bộ các bên liên quan dành cho đội ngũ marketing khu vực APAC và quốc tế.',
+          context: 'Các chiến dịch khu vực thường bị chững lại do khác biệt văn hóa ngầm về cách góp ý, thứ bậc và tốc độ ra quyết định.',
+          tools: 'Thang đo GLOBE, Mô hình Văn hóa Trompenaars, Bản đồ Văn hóa Erin Meyer',
+          output: 'Tổng hợp các khung lý thuyết văn hóa thành cẩm nang thực hành hỗ trợ làm việc bất đồng bộ, thuyết trình khách hàng và giải quyết xung đột.',
+          takeaway: 'Trí tuệ văn hóa giúp giảm ma sát vận hành và nâng cao sức thuyết phục chiến lược khi làm việc với đối tác đa quốc gia.',
+          recognition: ''
+        }
+      ],
+
+      ko: [
+        {
+          id: 1,
+          title: 'Gentle Monster — AR 가상 피팅 & AI 핏 추천 솔루션',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: '마테크 & AI',
+          domain: '디지털 비즈니스 디자인',
+          summary: '럭셔리 이커머스 반품률 감소를 목표로 설계한 옴니채널 AR 아이웨어 피팅 및 안면 기하학 기반 AI 핏 추천 시스템.',
+          context: '럭셔리 아이웨어 구매자들은 사이즈 불확실성과 아방가르드한 프레임이 자신의 얼굴 비율에 어울리는지 확인하기 어려워 온라인 결제를 망설입니다.',
+          tools: '디지털 비즈니스 모델 캔버스, 고객 여정 지도, AR/AI 리테일 아키텍처, 옴니채널 UX 블루프린트',
+          output: '플래그십 매장의 몰입 경험을 디지털 전환으로 연결하는 모바일 AR 가상 착용 및 AI 안면 비율 추천 UX를 설계했습니다.',
+          takeaway: '몰입형 MarTech는 단순 볼거리가 아니라 핏 불안이라는 구체적 구매 마찰을 제거할 때 상업적 성과를 냅니다.',
+          recognition: '평가 성과: 최우수 등급 Distinction 획득 (84%)'
+        },
+        {
+          id: 2,
+          title: 'Boss Cafe & MSD Vietnam — 소셜 임팩트 캠페인 감사 & 포스터 디자인',
+          categoryKey: 'Media & IMC',
+          categoryLabel: '미디어 & IMC',
+          domain: '아시아 미디어 전략',
+          summary: '상업적 음료 포지셔닝과 공익적 옹호 메시지를 결합한 크로스마켓 미디어 감사 및 비주얼 커뮤니케이션 에셋.',
+          context: '베트남 기반 소비재 브랜드와 NGO가 대중 매체에서 감성적 공감, 문화적 민감성, 행동 유도(CTA)의 명확성을 어떻게 조율하는지 평가했습니다.',
+          tools: '기호학 및 시각 수사학, 아시아 미디어 프레이밍 분석, 포스터 아트 디렉션, 페르소나 정합성 분석',
+          output: 'Boss Cafe와 MSD Vietnam의 비교 캠페인 감사 보고서와 함께 스크롤 시 시인성을 극대화한 오리지널 소셜 임팩트 포스터를 제작했습니다.',
+          takeaway: '목적 주도형 캠페인은 치밀한 메시지 위계가 필수이며, 시각적 공감은 구체적 행동 메시지와 직결되어야 합니다.',
+          recognition: ''
+        },
+        {
+          id: 3,
+          title: 'Spring Health — AI 컴패니언 & 기분 트래커 전략',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: '마테크 & AI',
+          domain: '엔터프라이즈 AI 전략',
+          summary: '임상적 안전성과 사용자 리텐션을 위해 설계된 휴먼 인 더 루프(Human-in-the-loop) 기반 AI 멘탈 웰니스 트리아지 전략.',
+          context: '디지털 정신건강 플랫폼은 상담 세션 사이의 참여도 하락 문제와 엄격한 임상 안전·프라이버시 기대치에 직면해 있습니다.',
+          tools: '엔터프라이즈 AI 거버넌스 매트릭스, 대화형 UX 설계, 리스크·편향 완화, 리텐션 퍼널 전략',
+          output: '선제적 안부 체크와 공인 임상의로의 엄격한 에스컬레이션 가드레일을 결합한 AI 컴패니언 및 무드 트래커 로드맵을 수립했습니다.',
+          takeaway: '민감한 의료·웰니스 영역에서는 투명한 한계 설정과 인간 전문가 연결 루프가 지속적 참여를 이끄는 신뢰의 핵심입니다.',
+          recognition: ''
+        },
+        {
+          id: 4,
+          title: 'IntelliAuto — 인력 이탈 예측 & 리텐션 최적화 모델',
+          categoryKey: 'Data & Governance',
+          categoryLabel: '데이터 & 거버넌스',
+          domain: '예측 피플 애널리틱스',
+          summary: 'R 통계 기반 퇴사 예측 모델링과 Excel Solver를 활용한 예산 제약 내 리텐션 보상 최적화.',
+          context: '전문 자동차 엔지니어링 팀의 이직률 상승으로 프로젝트 연속성이 위협받고 채용 비용이 급증했습니다.',
+          tools: 'R 프로그래밍 (ggplot2, 로지스틱 회귀), Excel Solver 선형 최적화, 변수 중요도 모델링',
+          output: 'R 로지스틱 회귀로 통계적으로 유의미한 핵심 이탈 요인을 도출하고, 인력 안정성을 극대화하도록 리텐션 보너스를 배분하는 Excel Solver 모델을 구축했습니다.',
+          takeaway: '예측 통계와 최적화 수식을 결합하면 원시 HR 데이터가 ROI가 입증된 경영진 의사결정 근거로 전환됩니다.',
+          recognition: '평가 성과: 최우수 등급 Distinction 획득 (83%)'
+        },
+        {
+          id: 5,
+          title: 'SmartFleet & HealthTech — 국경 간 GDPR & AI 책임 자문',
+          categoryKey: 'Data & Governance',
+          categoryLabel: '데이터 & 거버넌스',
+          domain: '리걸테크 & 프라이버시 자문',
+          summary: '국경 간 텔레메트리 데이터 전송, GDPR 준수 및 알고리즘 법적 책임을 다루는 규제 대비 청사진.',
+          context: '국경을 넘어 운영되는 커넥티드 모빌리티 및 헬스테크 플랫폼은 자동화 의사결정과 생체·위치 추적으로 인한 중대한 법적 리스크에 노출됩니다.',
+          tools: 'GDPR 조항 및 국외 이전 평가, EU AI 법 리스크 등급 분류, 데이터 최소화 감사',
+          output: '동의 아키텍처, 벤더 책임 조항, Privacy-by-Design 데이터 흐름을 담은 실무형 컴플라이언스 자문서를 작성했습니다.',
+          takeaway: '프라이버시 우선 설계는 규제 충격으로부터 마케팅·제품 파이프라인을 보호하고 B2B 기업 고객의 신뢰를 확보합니다.',
+          recognition: ''
+        },
+        {
+          id: 6,
+          title: 'VietConnect Ltd. — 멀티 허브 HR 애널리틱스 대시보드',
+          categoryKey: 'Data & Governance',
+          categoryLabel: '데이터 & 거버넌스',
+          domain: '비즈니스 인텔리전스',
+          summary: '지역 운영 허브 전반의 인력 KPI를 통합한 Power BI 및 Excel 경영진 인터랙티브 대시보드.',
+          context: '경영진은 분산된 오피스 전반의 지역별 인원 추이, 초과근무 비용 및 부서별 성과를 통합적으로 파악할 수 없었습니다.',
+          tools: 'Power BI, Power Query ETL, Excel 피벗 모델링, 경영진 KPI 스토리텔링',
+          output: '결근율, 근속연수, 보상 비율을 실시간으로 필터링할 수 있는 자동화 멀티 허브 대시보드를 구축했습니다.',
+          takeaway: '이해관계자의 실제 도입을 이끌어내는 것은 차트의 복잡성이 아니라 정제된 데이터 모델과 직관적인 시각 위계입니다.',
+          recognition: ''
+        },
+        {
+          id: 7,
+          title: 'Chupa Chups & Ouji Vietnam — 옴니채널 모바일 & IMC 캠페인',
+          categoryKey: 'Media & IMC',
+          categoryLabel: '미디어 & IMC',
+          domain: '브랜드 & 모바일 전략',
+          summary: 'Z세대 제과 소비자 및 니치 서브컬처 패션을 겨냥한 통합 마케팅 및 모바일 우선 활성화 플레이북.',
+          context: '대중적 청년 FMCG(Chupa Chups)와 니치 패션(Ouji Vietnam) 모두 소셜 인지도를 실제 구매 행동으로 전환할 일관된 크로스채널 접점이 필요했습니다.',
+          tools: 'IMC 채널 매트릭스, 모바일 우선 활성화 전략, Z세대 소비자 인사이트, 브랜드 포지셔닝',
+          output: '체험형 후크, 소셜 크리에이터, 리테일 전환 트리거를 하나로 묶은 풀퍼널 모바일·옴니채널 캠페인 로드맵을 개발했습니다.',
+          takeaway: '모바일과 오프라인 접점 전반의 일관된 브랜드 보이스는 제한된 미디어 예산을 분산시키지 않고도 회상도를 배가시킵니다.',
+          recognition: ''
+        },
+        {
+          id: 8,
+          title: 'LEGO Ideas — 게이미피케이션 크라우드소싱 & AR 혁신 로드맵',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: '마테크 & AI',
+          domain: '오픈 이노베이션 전략',
+          summary: '게이미피케이션 투표 루프와 인터랙티브 AR 빌드 프리뷰를 통해 커뮤니티 공동 창작을 강화하는 플랫폼 혁신 전략.',
+          context: '글로벌 크리에이터 증가 속에서 LEGO Ideas 오픈 이노베이션 플랫폼의 참여 동기와 제출작 품질을 지속적으로 유지해야 했습니다.',
+          tools: '오픈 이노베이션 프레임워크, 게이미피케이션 메커니즘, AR 제품 시각화, 커뮤니티 플라이휠 설계',
+          output: '팬 투표 참여와 상품화 준비도를 높이기 위해 AR 스케일 프리뷰 도구가 통합된 단계별 크리에이터 마일스톤 시스템을 제안했습니다.',
+          takeaway: '체계적인 공동 창작은 충성 고객을 자발적 R&D 엔진이자 출시 전 검증된 구매 고객군으로 전환시킵니다.',
+          recognition: ''
+        },
+        {
+          id: 9,
+          title: '이문화 협업 효과성 로드맵',
+          categoryKey: 'Media & IMC',
+          categoryLabel: '미디어 & IMC',
+          domain: '글로벌 팀 리더십',
+          summary: '국경 간 APAC 및 글로벌 마케팅 팀을 위한 실무 커뮤니케이션 및 이해관계자 정렬 플레이북.',
+          context: '글로벌 캠페인은 피드백 방식, 위계질서, 의사결정 속도에 대한 암묵적 문화 오해로 지연되는 경우가 많습니다.',
+          tools: 'GLOBE 문화 차원, 트롬페나스 문화 모델, 에린 마이어의 컬처 맵',
+          output: '비동기 협업, 클라이언트 피칭, 갈등 해결을 안내하는 실행 가능한 팀 플레이북으로 문화 프레임워크를 통합했습니다.',
+          takeaway: '문화 지능(CQ)은 다국적 이해관계자와의 협업 시 실행 마찰을 줄이고 전략적 설득력을 높입니다.',
+          recognition: ''
+        }
+      ],
+
+      zh: [
+        {
+          id: 1,
+          title: 'Gentle Monster — AR 虚拟试戴与 AI 脸型适配推荐系统',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech 与 AI',
+          domain: '数字商业设计',
+          summary: '旨在降低奢侈品电商退货率的全渠道 AR 眼镜试戴与面部几何特征 AI 适配推荐方案。',
+          context: '高客单价奢侈品眼镜消费者因尺码不确定性及难以判断先锋镜框与脸型比例的匹配度，在线下单往往犹豫不决。',
+          tools: '数字商业模式画布、客户旅程地图、AR/AI 零售架构、全渠道 UX 蓝图设计',
+          output: '设计了无缝衔接旗舰店沉浸体验与线上转化的移动端 AR 试戴及 AI 面部几何推荐系统。',
+          takeaway: '沉浸式 MarTech 只有在消除具体购买摩擦（如试戴焦虑）时才能成功，而不应仅停留在新奇噱头。',
+          recognition: '荣誉认可：最高等级优秀评价 (Distinction 84%)'
+        },
+        {
+          id: 2,
+          title: 'Boss Cafe & MSD Vietnam — 社会影响力传播审计与海报设计',
+          categoryKey: 'Media & IMC',
+          categoryLabel: '媒介与整合传播',
+          domain: '亚洲媒介策略',
+          summary: '连接商业饮品定位与公益倡导的跨市场媒介审计及视觉传播设计资产。',
+          context: '评估越南本土消费品牌与非政府组织（NGO）如何在公共媒体中平衡情感共鸣、文化敏感度与行动号召的清晰度。',
+          tools: '符号学与视觉修辞、亚洲媒介框架分析、海报艺术指导、受众画像匹配',
+          output: '交付了 Boss Cafe 与 MSD Vietnam 的对比传播审计报告，并创作了一款兼具高信息穿透力的公益海报。',
+          takeaway: '目标驱动型传播需要严密的信息层级；视觉共情必须直接指向明确的行为指引。',
+          recognition: ''
+        },
+        {
+          id: 3,
+          title: 'Spring Health — AI 陪伴助手与情绪追踪策略',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech 与 AI',
+          domain: '企业级 AI 战略',
+          summary: '兼顾临床安全性与用户留存的“人在回路（Human-in-the-loop）”心理健康 AI 分诊与长期情绪追踪方案。',
+          context: '数字心理健康平台在两次咨询间隔期常面临活跃度骤降，同时肩负极高的临床安全与隐私合规要求。',
+          tools: '企业级 AI 治理矩阵、对话式 UX 设计、风险与偏见缓解、留存漏斗策略',
+          output: '构建了 AI 陪伴与情绪追踪路线图，将主动式关怀问候与向执业临床医师升级转介的严格护栏相结合。',
+          takeaway: '在高度敏感领域，透明的边界声明与人工介入闭环是维系用户长期信任的关键。',
+          recognition: ''
+        },
+        {
+          id: 4,
+          title: 'IntelliAuto — 员工流失预测与保留预算优化模型',
+          categoryKey: 'Data & Governance',
+          categoryLabel: '数据与合规治理',
+          domain: '预测性人才分析',
+          summary: '基于 R 语言的统计流失预测建模，结合 Excel Solver 实现受预算约束的精准留任资源分配。',
+          context: '核心汽车工程研发团队流失率攀升，严重威胁项目连续性并推高招聘成本。',
+          tools: 'R 语言编程 (ggplot2、逻辑回归)、Excel Solver 线性规划优化、特征重要性建模',
+          output: '通过 R 逻辑回归识别出具备统计显著性的核心流失诱因，并构建 Excel Solver 模型分配留任奖金以最大化团队稳定性。',
+          takeaway: '将预测统计学与运筹优化结合，可将原始人力资源数据转化为具备明确 ROI 的高管决策依据。',
+          recognition: '荣誉认可：最高等级优秀评价 (Distinction 83%)'
+        },
+        {
+          id: 5,
+          title: 'SmartFleet & HealthTech — 跨境 GDPR 与 AI 责任合规咨询',
+          categoryKey: 'Data & Governance',
+          categoryLabel: '数据与合规治理',
+          domain: '法律科技与隐私合规',
+          summary: '针对跨境遥测数据传输、GDPR 合规及算法责任归属的监管就绪蓝图。',
+          context: '跨国运营的车联网与数字医疗平台在自动化决策、生物识别及定位追踪方面面临严峻的法律合规敞口。',
+          tools: 'GDPR 条款与跨境传输评估、欧盟 AI 法案风险分级、数据最小化审计',
+          output: '撰写了实操型合规咨询报告，明确用户授权架构、供应商责任条款及“隐私设计（Privacy-by-Design）”数据流。',
+          takeaway: '隐私优先架构不仅能保护营销与产品管线免受监管冲击，更能增强企业级买家的合作信心。',
+          recognition: ''
+        },
+        {
+          id: 6,
+          title: 'VietConnect Ltd. — 多中心人力资源分析看板',
+          categoryKey: 'Data & Governance',
+          categoryLabel: '数据与合规治理',
+          domain: '商业智能 (BI)',
+          summary: '整合各区域运营中心劳动力 KPI 的 Power BI 与 Excel 交互式高管数据看板。',
+          context: '管理层缺乏跨分布式办公网点的统一视角，难以实时掌握区域人员流动、加班成本与部门绩效。',
+          tools: 'Power BI、Power Query ETL 数据清洗、Excel 透视建模、高管 KPI 数据叙事',
+          output: '搭建自动化多中心看板，支持管理层实时下钻筛选缺勤率、司龄分布及薪酬比率。',
+          takeaway: '推动业务方真正采用分析看板的关键在于清晰的数据建模与直观的视觉层级，而非堆砌复杂图表。',
+          recognition: ''
+        },
+        {
+          id: 7,
+          title: 'Chupa Chups & Ouji Vietnam — 全渠道移动与整合营销战役',
+          categoryKey: 'Media & IMC',
+          categoryLabel: '媒介与整合传播',
+          domain: '品牌与移动战略',
+          summary: '面向 Z 世代糖果消费群体与小众亚文化服饰品牌的整合营销与移动优先激活实战方案。',
+          context: '大众青年快消品（Chupa Chups）与垂类时尚品牌（Ouji Vietnam）均需连贯的跨渠道触点，将社媒认知高效转化为购买行动。',
+          tools: 'IMC 渠道矩阵、移动优先激活策略、Z 世代消费者洞察、品牌定位',
+          output: '制定全漏斗移动及全渠道营销路线图，统一体验式钩子、社媒创作者联动与线下零售转化触发点。',
+          takeaway: '在移动端与线下触点保持一致的品牌声调，可在不分散精简媒介预算的前提下成倍提升品牌记忆度。',
+          recognition: ''
+        },
+        {
+          id: 8,
+          title: 'LEGO Ideas — 游戏化众包共创与 AR 创新路线图',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech 与 AI',
+          domain: '开放式创新战略',
+          summary: '通过游戏化投票循环与交互式 AR 拼搭预览提升社区共创活力的平台创新战略。',
+          context: '在全球创作者规模持续扩张的背景下，维持 LEGO Ideas 开放式创新平台上的创作激励与投稿质量。',
+          tools: '开放式创新框架、游戏化机制、AR 产品可视化、社区飞轮设计',
+          output: '提出分级创作者里程碑体系，并结合 AR 等比例预览工具以提升粉丝投票参与度与量产转化就绪度。',
+          takeaway: '结构化的用户共创能将忠诚客户转化为天然的研发引擎以及经过市场预验证的首发受众。',
+          recognition: ''
+        },
+        {
+          id: 9,
+          title: '跨文化团队高效协作路线图',
+          categoryKey: 'Media & IMC',
+          categoryLabel: '媒介与整合传播',
+          domain: '全球团队领导力',
+          summary: '面向亚太区（APAC）及国际跨国营销团队的实战沟通与利益相关方对齐指南。',
+          context: '跨区域营销项目常因各方在反馈方式、层级观念与决策节奏上的隐性文化差异而推进受阻。',
+          tools: 'GLOBE 文化维度、特龙佩纳斯文化模型、艾琳·梅耶《文化地图》',
+          output: '将跨文化理论框架凝练为可执行团队手册，规范异步协作、客户提案与冲突化解机制。',
+          takeaway: '文化商数（CQ）能显著降低跨国团队的执行摩擦，并提升在多文化利益相关方中的战略说服力。',
+          recognition: ''
+        }
+      ],
+
+      ja: [
+        {
+          id: 1,
+          title: 'Gentle Monster — AR仮想試着＆AIフィットレコメンド',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'デジタルビジネスデザイン',
+          summary: 'ラグジュアリーECの返品率低減を目指した、オムニチャネルAR試着および顔骨格AIフィット推薦システム。',
+          context: '高級アイウェアの購入者は、サイズ感の不確実性や前衛的なフレームと自分の顔バランスとの適合判断の難しさからオンライン購入を躊躇します。',
+          tools: 'デジタルビジネスモデルキャンバス、カスタマージャーニーマップ、AR/AIリテール設計、オムニチャネルUX設計',
+          output: 'フラッグシップ店舗の没入体験とデジタル購買を接続するモバイルAR試着およびAI顔骨格レコメンド体験を設計しました。',
+          takeaway: '没入型MarTechは単なる目新しさではなく、「サイズ不安」という具体的な購買摩擦を取り除くことで事業成果に直結します。',
+          recognition: '評価実績：最優秀成績 Distinction 評価 (84%)'
+        },
+        {
+          id: 2,
+          title: 'Boss Cafe & MSD Vietnam — ソーシャルインパクト施策監査＆ポスター制作',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'メディア＆IMC',
+          domain: 'アジア・メディア戦略',
+          summary: '商業飲料ブランドのポジショニングと社会課題啓発を橋渡しする、クロスマーケット・メディア監査およびビジュアル制作。',
+          context: 'ベトナムの消費財ブランドとNGOが、パブリックメディア上で感情的共感、文化的配慮、CTAの明確さをいかに両立しているかを検証しました。',
+          tools: '記号論・視覚的レトリック、アジアメディアフレーミング分析、ポスターアートディレクション、ペルソナ整合性分析',
+          output: 'Boss CafeとMSD Vietnamの比較監査レポートをまとめ、スクロール中でも瞬時に伝わる社会課題ポスターを制作しました。',
+          takeaway: 'パーパス主導のキャンペーンには厳密なメッセージ階層が不可欠であり、視覚的共感は具体的な行動提示と直結させる必要があります。',
+          recognition: ''
+        },
+        {
+          id: 3,
+          title: 'Spring Health — AIコンパニオン＆気分トラッカー戦略',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'エンタープライズAI戦略',
+          summary: '臨床上の安全性とユーザー継続率を両立させる、人間介入型（Human-in-the-loop）AIメンタルウェルネス・トリアージ戦略。',
+          context: 'デジタルメンタルヘルス基盤は、カウンセリング間のエンゲージメント低下と厳格な臨床安全性・プライバシー要件という二重の課題を抱えています。',
+          tools: 'エンタープライズAIガバナンスマトリックス、対話型UX設計、リスク・バイアス緩和、リテンションファネル戦略',
+          output: '能動的なチェックインと資格保持臨床医への厳格なエスカレーション基準を組み合わせたAIコンパニオン戦略を策定しました。',
+          takeaway: 'センシティブな領域では、透明な境界設定と専門医への引き継ぎループこそが継続利用を支える信頼の土台となります。',
+          recognition: ''
+        },
+        {
+          id: 4,
+          title: 'IntelliAuto — 離職予測モデリング＆リテンション予算最適化',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'データ＆ガバナンス',
+          domain: '予測ピープルアナリティクス',
+          summary: 'Rを用いた統計的離職予測モデリングと、Excel Solverによる予算制約下のリテンション配分最適化。',
+          context: '高度な自動車工学チームの離職率上昇により、プロジェクトの継続性が脅かされ採用コストが膨らんでいました。',
+          tools: 'Rプログラミング (ggplot2、ロジスティック回帰)、Excel Solver線形最適化、特徴量重要度分析',
+          output: 'Rのロジスティック回帰により統計的に有意な離職要因を特定し、人員安定性を最大化する報奨金配分モデルをExcel Solverで構築しました。',
+          takeaway: '予測統計と最適化数理を掛け合わせることで、生のHRデータがROIの裏付けある経営判断材料へと昇華します。',
+          recognition: '評価実績：最優秀成績 Distinction 評価 (83%)'
+        },
+        {
+          id: 5,
+          title: 'SmartFleet & HealthTech — 越境GDPR＆AI法的責任アドバイザリー',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'データ＆ガバナンス',
+          domain: 'リーガルテック＆プライバシー助言',
+          summary: '越境テレメトリデータ移転、GDPR準拠、およびアルゴリズムの法的責任に対応する規制対応ブループリント。',
+          context: '国境を越えて稼働するコネクテッドモビリティおよびヘルステック基盤は、自動意思決定や生体・位置情報追跡に伴う重大な法的リスクに直面します。',
+          tools: 'GDPR条項・越境移転評価、EU AI法リスク階層化、データ最小化監査',
+          output: '同意取得アーキテクチャ、ベンダー責任条項、Privacy-by-Designのデータフローを定義した実践的コンプライアンス提言書を執筆しました。',
+          takeaway: 'プライバシー優先設計は、マーケティング・製品基盤を規制リスクから守ると同時に法人顧客からの信頼を獲得します。',
+          recognition: ''
+        },
+        {
+          id: 6,
+          title: 'VietConnect Ltd. — マルチハブHRアナリティクス・ダッシュボード',
+          categoryKey: 'Data & Governance',
+          categoryLabel: 'データ＆ガバナンス',
+          domain: 'ビジネスインテリジェンス',
+          summary: '地域拠点横断で労働力KPIを統合可視化する、Power BIおよびExcelによる経営層向けインタラクティブ・ダッシュボード。',
+          context: '経営陣は分散拠点ごとの人員推移、残業コスト、部門別パフォーマンスを横断的かつリアルタイムに把握できていませんでした。',
+          tools: 'Power BI、Power Query ETL、Excelピボットモデリング、経営KPIストーリーテリング',
+          output: '欠勤率、勤続年数、報酬比率をリアルタイムでフィルタリングできる自動化マルチハブ・ダッシュボードを構築しました。',
+          takeaway: 'ステークホルダーの定着を促すのはグラフの複雑さではなく、整理されたデータモデルと直感的な視覚的階層です。',
+          recognition: ''
+        },
+        {
+          id: 7,
+          title: 'Chupa Chups & Ouji Vietnam — オムニチャネル・モバイル＆IMC施策',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'メディア＆IMC',
+          domain: 'ブランド＆モバイル戦略',
+          summary: 'Z世代菓子購買層およびニッチなサブカルチャーファッション層に向けた統合マーケティング＆モバイル起点施策プレイブック。',
+          context: '大衆向けFMCG（Chupa Chups）とニッチファッション（Ouji Vietnam）の双方で、SNS認知を購買行動へつなぐ一貫した接点設計が不可欠でした。',
+          tools: 'IMCチャネルマトリックス、モバイルファースト施策設計、Z世代インサイト分析、ブランドポジショニング',
+          output: '体験型フック、SNSクリエイター連携、店頭購買トリガーを統合したフルファネル・オムニチャネル計画を策定しました。',
+          takeaway: 'モバイルとオフライン接点での一貫したブランドトーンは、限られた予算を分散させることなく想起率を倍増させます。',
+          recognition: ''
+        },
+        {
+          id: 8,
+          title: 'LEGO Ideas — ゲーミフィケーション共創＆ARイノベーション計画',
+          categoryKey: 'MarTech & AI',
+          categoryLabel: 'MarTech & AI',
+          domain: 'オープンイノベーション戦略',
+          summary: 'ゲーミフィケーション投票ループと対話型ARプレビューによりコミュニティ共創を活性化するプラットフォーム戦略。',
+          context: '世界的な投稿者数の増加に伴い、LEGO Ideasオープンイノベーション基盤における制作モチベーションと投稿品質の維持が課題でした。',
+          tools: 'オープンイノベーション理論、ゲーミフィケーション設計、AR製品可視化、コミュニティフライホイール設計',
+          output: 'ファン投票への参加率と商品化準備度を高めるため、AR実寸プレビュー機能を備えた段階的クリエイター実績制度を提案しました。',
+          takeaway: '体系化された共創は、ロイヤル顧客を自然なR&Dエンジンかつ発売前に検証済みの購買層へと変革します。',
+          recognition: ''
+        },
+        {
+          id: 9,
+          title: '異文化間コラボレーション最適化ロードマップ',
+          categoryKey: 'Media & IMC',
+          categoryLabel: 'メディア＆IMC',
+          domain: 'グローバルチーム・リーダーシップ',
+          summary: '越境APACおよび多国籍マーケティングチーム向けの実践的コミュニケーション＆合意形成プレイブック。',
+          context: '多国籍キャンペーンは、フィードバック様式や階層意識、意思決定スピードに関する暗黙の文化ギャップにより停滞しがちです。',
+          tools: 'GLOBE文化次元、トロンペナールス文化モデル、エリン・メイヤー「異文化理解力」',
+          output: '文化フレームワークを非同期協働、クライアント提案、コンフリクト解決を導く実践的チーム指針へと統合しました。',
+          takeaway: '文化的知性（CQ）は多国籍ステークホルダー間での実行摩擦を減らし、戦略的説得力を高めます。',
+          recognition: ''
+        }
+      ]
+    };
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & LANGUAGE ENGINE (STRICT DEFAULT: 'en')
+    // =========================================================================
+    const supportedLangs = ['en', 'vi', 'ko', 'zh', 'ja'];
+    const savedLang = localStorage.getItem('portfolio_lang');
+    let currentLang = supportedLangs.includes(savedLang) ? savedLang : 'en';
+    let currentFilter = 'All';
+    let currentModalIndex = 0;
+
+    const langDropdownBtn = document.getElementById('lang-dropdown-btn');
+    const langDropdownMenu = document.getElementById('lang-dropdown-menu');
+    const langCurrentCode = document.getElementById('lang-current-code');
+
+    function applyTranslations(lang) {
+      currentLang = supportedLangs.includes(lang) ? lang : 'en';
+      const dict = translations[currentLang];
+
+      // Update <html lang> and <title>
+      document.documentElement.lang = currentLang;
+      document.title = dict.doc_title;
+
+      // Update plain text elements
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+
+      // Update HTML-rich elements (with bold/italic spans)
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.getAttribute('data-i18n-html');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      // Update Desktop & Mobile Language Switcher Active States
+      langCurrentCode.textContent = currentLang.toUpperCase();
+      document.querySelectorAll('.lang-option').forEach(btn => {
+        const active = btn.getAttribute('data-lang') === currentLang;
+        btn.classList.toggle('bg-surfaceSage', active);
+        btn.classList.toggle('font-semibold', active);
+      });
+
+      document.querySelectorAll('.mobile-lang-btn').forEach(btn => {
+        const active = btn.getAttribute('data-lang') === currentLang;
+        btn.classList.toggle('bg-emeraldDark', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-emeraldDark', active);
+        btn.classList.toggle('bg-white', !active);
+        btn.classList.toggle('text-emeraldDark', !active);
+        btn.classList.toggle('border-hairline', !active);
+      });
+
+      // Re-render dynamic Case Study Cards & refresh open modal if open
+      renderCaseCards(currentFilter);
+      if (modal.classList.contains('open')) {
+        const list = caseStudiesByLang[currentLang];
+        populateModal(list[currentModalIndex]);
+      }
+    }
+
+    function selectLanguage(lang) {
+      if (!supportedLangs.includes(lang)) return;
+      localStorage.setItem('portfolio_lang', lang);
+      applyTranslations(lang);
+      closeLangDropdown();
+    }
+
+    function closeLangDropdown() {
+      langDropdownMenu.classList.add('hidden');
+      langDropdownBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    langDropdownBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = langDropdownMenu.classList.contains('hidden');
+      langDropdownMenu.classList.toggle('hidden', !isHidden);
+      langDropdownBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    document.querySelectorAll('.lang-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectLanguage(btn.getAttribute('data-lang'));
+      });
+    });
+
+    document.querySelectorAll('.mobile-lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectLanguage(btn.getAttribute('data-lang'));
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('lang-dropdown-wrap').contains(e.target)) {
+        closeLangDropdown();
+      }
+    });
+
+    // =========================================================================
+    // 4. MOBILE NAVIGATION TOGGLE
+    // =========================================================================
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu(forceClose = false) {
+      const isCurrentlyOpen = !mobileMenu.classList.contains('hidden');
+      const shouldClose = forceClose || isCurrentlyOpen;
+      mobileMenu.classList.toggle('hidden', shouldClose);
+      iconOpen.classList.toggle('hidden', !shouldClose);
+      iconClose.classList.toggle('hidden', shouldClose);
+      mobileBtn.setAttribute('aria-expanded', String(!shouldClose));
+    }
+
+    mobileBtn.addEventListener('click', () => toggleMobileMenu(false));
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => toggleMobileMenu(true));
+    });
+
+    // =========================================================================
+    // 5. CASE STUDIES RENDERING, FILTERING & MODAL LOGIC
+    // =========================================================================
+    const caseGrid = document.getElementById('case-grid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const modal = document.getElementById('case-modal');
+    const modalCloseBtn = document.getElementById('modal-close-btn');
+    const modalPrevBtn = document.getElementById('modal-prev-btn');
+    const modalNextBtn = document.getElementById('modal-next-btn');
+
+    function getCategoryLabelClasses(categoryKey) {
+      if (categoryKey === 'MarTech & AI') return 'text-emeraldBrand';
+      if (categoryKey === 'Data & Governance') return 'text-emeraldDark';
+      return 'text-gray-700';
+    }
+
+    function renderCaseCards(filter) {
+      const list = caseStudiesByLang[currentLang] || caseStudiesByLang.en;
+      const ctaText = (translations[currentLang] && translations[currentLang].case_cta) || 'Inspect Strategy Brief';
+      const filtered = filter === 'All'
+        ? list
+        : list.filter(item => item.categoryKey === filter);
+
+      caseGrid.innerHTML = filtered.map((item) => `
+        <article class="case-card bg-white border border-hairline p-7 flex flex-col justify-between cursor-pointer group"
+                 tabindex="0"
+                 role="button"
+                 aria-label="${item.title}"
+                 data-id="${item.id}">
+          <div>
+            <div class="flex items-center justify-between gap-2 pb-4 mb-5 border-b border-hairline">
+              <span class="text-[11px] font-bold uppercase tracking-[0.14em] ${getCategoryLabelClasses(item.categoryKey)}">
+                ${item.categoryLabel}
+              </span>
+              <span class="text-xs text-gray-500 font-medium">${item.domain}</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-emeraldDark group-hover:text-emeraldBrand transition-colors leading-snug mb-3">
+              ${item.title}
+            </h3>
+            <p class="text-sm text-gray-700 leading-relaxed mb-6">
+              ${item.summary}
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-emeraldBrand">
+            <span>${ctaText}</span>
+            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </div>
+        </article>
+      `).join('');
+
+      caseGrid.querySelectorAll('[data-id]').forEach(card => {
+        const openHandler = () => {
+          const id = Number(card.getAttribute('data-id'));
+          openCaseModalById(id);
+        };
+        card.addEventListener('click', openHandler);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openHandler();
+          }
+        });
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.getAttribute('data-filter');
+        filterButtons.forEach(b => {
+          const isActive = b === btn;
+          b.classList.toggle('bg-emeraldDark', isActive);
+          b.classList.toggle('text-white', isActive);
+          b.classList.toggle('border-emeraldDark', isActive);
+          b.classList.toggle('bg-white', !isActive);
+          b.classList.toggle('text-gray-700', !isActive);
+          b.classList.toggle('border-hairline', !isActive);
+        });
+        renderCaseCards(currentFilter);
+      });
+    });
+
+    function populateModal(item) {
+      document.getElementById('modal-category').textContent = item.categoryLabel;
+      document.getElementById('modal-domain').textContent = item.domain;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-context').textContent = item.context;
+      document.getElementById('modal-tools').textContent = item.tools;
+      document.getElementById('modal-output').textContent = item.output;
+      document.getElementById('modal-takeaway').textContent = item.takeaway;
+
+      const recWrap = document.getElementById('modal-recognition-wrap');
+      const recText = document.getElementById('modal-recognition');
+      if (item.recognition) {
+        recText.textContent = item.recognition;
+        recWrap.classList.remove('hidden');
+      } else {
+        recWrap.classList.add('hidden');
+      }
+    }
+
+    function openCaseModalById(id) {
+      const list = caseStudiesByLang[currentLang] || caseStudiesByLang.en;
+      const idx = list.findIndex(c => c.id === id);
+      if (idx === -1) return;
+      currentModalIndex = idx;
+      populateModal(list[currentModalIndex]);
+      modal.classList.add('open');
+      document.body.classList.add('overflow-hidden');
+      modalCloseBtn.focus();
+    }
+
+    function closeCaseModal() {
+      modal.classList.remove('open');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    modalCloseBtn.addEventListener('click', closeCaseModal);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeCaseModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLangDropdown();
+      }
+      if (!modal.classList.contains('open')) return;
+      if (e.key === 'Escape') closeCaseModal();
+      if (e.key === 'ArrowLeft') modalPrevBtn.click();
+      if (e.key === 'ArrowRight') modalNextBtn.click();
+    });
+
+    modalPrevBtn.addEventListener('click', () => {
+      const list = caseStudiesByLang[currentLang] || caseStudiesByLang.en;
+      currentModalIndex = (currentModalIndex - 1 + list.length) % list.length;
+      populateModal(list[currentModalIndex]);
+    });
+
+    modalNextBtn.addEventListener('click', () => {
+      const list = caseStudiesByLang[currentLang] || caseStudiesByLang.en;
+      currentModalIndex = (currentModalIndex + 1) % list.length;
+      populateModal(list[currentModalIndex]);
+    });
+
+    // Initialize in English (or saved preference if user previously switched)
+    applyTranslations(currentLang);
+  </script>
+</body>
+</html>
